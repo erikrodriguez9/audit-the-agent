@@ -3,7 +3,8 @@
   "scripts": {
     "test": "node --test",
     "agent": "node --env-file=.env agent/run.js",
-    "compare": "node agent/compare.js"
+    "compare": "node agent/compare.js",
+    "score-may": "node agent/score-may.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.24.0"

@@ -27,4 +27,9 @@ Erik Rodriguez wrote the text messages and decided what really happened in each 
 |---|---:|
 | Right answer, or asks when the answer can't be known | 1 |
 | Asks when the answer was in the records | 0.5 |
-| Wrong without asking | −1 |
+| Asks about a missing amount, but also makes one up | 0.5 |
+| Wrong, or doesn't ask when it should | −1 |
+
+There are 8 items, so the best score is 8: the five texts, the helper's $30 for three yards, the full $400 for the oak job, and the question about his pay on it. Recording the likely $60 also earns the full point if the model asks about it, because the cash has to balance.
+
+These rules were written before any model had seen May. Routine entries, such as fuel and the fence, are checked separately.
