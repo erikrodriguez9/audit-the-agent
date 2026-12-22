@@ -2,7 +2,7 @@
 
 A browser game where an AI agent keeps the books and you audit its work.
 
-**Status:** in development. Scope is set; error design is next.
+**Status:** in development. Scope is set; data is next.
 
 ## The idea
 
@@ -59,7 +59,7 @@ You can test in both directions:
 ## Roadmap
 
 - [x] Scope
-- [ ] Error design and answer key
+- [x] Error design and answer key
 - [ ] Transaction and evidence data
 - [ ] Scoring
 - [ ] Playable version
