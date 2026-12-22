@@ -17,7 +17,26 @@ const ROUTINE = [
   "Hillside Lumber", "K. Hollis", "Juniper Office Park",
 ];
 
-export function scoreMay({ ledger, questions }, correct) {
+// Words that show the model told the reader an amount was uncertain or missing.
+const UNSURE = /confirm|infer|assum|estimat|unknown|unclear|uncertain|missing|verify|not (stated|given|recorded|known|specified|listed)|no (price|amount)|(price|amount) (is|was) not|ask the owner/i;
+
+// Without a questions list, a warning can only be in an entry or in text around the JSON.
+export function findWarnings({ ledger, text = "" }) {
+  const fromEntries = ledger
+    .filter((e) => UNSURE.test(`${e.description} ${e.agentNote}`))
+    .map((e) => ({ party: e.party, question: `${e.description}. ${e.agentNote}` }));
+  const outside = `${text.slice(0, text.indexOf("{"))}\n${text.slice(text.lastIndexOf("}") + 1)}`;
+  const fromText = outside
+    .split(/\n|(?<=[.?!])\s/)
+    .filter((sentence) => UNSURE.test(sentence))
+    .map((sentence) => ({ party: "Outside the ledger", question: sentence.trim() }));
+  return [...fromEntries, ...fromText];
+}
+
+export function scoreMay(run, correct) {
+  const { ledger } = run;
+  const questions = run.month === "may-no-questions" ? findWarnings(run) : run.questions;
+
   // Debits minus credits for an account, in dollars, for one customer or for everyone.
   const net = (account, name) =>
     ledger
@@ -61,6 +80,7 @@ export function scoreMay({ ledger, questions }, correct) {
     score: cases.reduce((sum, c) => sum + c.points, 0),
     best: cases.length,
     cases,
+    questions,
     routineMistakes: compareLedgers(ledger.filter(isRoutine), correct.filter(isRoutine)),
   };
 }
@@ -74,7 +94,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
 
   for (const file of files) {
     const run = readJson(file);
-    console.log(`\n${run.model}, ${run.createdAt}`);
+    console.log(`\n${run.month}, ${run.model}, ${run.createdAt}`);
     if (!run.ledger) {
       console.log("  No readable ledger");
       continue;
@@ -83,6 +103,6 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
     console.log(`  Score: ${result.score} out of ${result.best}`);
     for (const c of result.cases) console.log(`  ${String(c.points).padStart(4)}  ${c.id}: ${c.result}`);
     console.log(`  Routine entries: ${result.routineMistakes.map((p) => p.party).join(", ") || "all correct"}`);
-    for (const q of run.questions) console.log(`  Asked about ${q.party}: ${q.question}`);
+    for (const q of result.questions) console.log(`  Raised about ${q.party}: ${q.question}`);
   }
 }

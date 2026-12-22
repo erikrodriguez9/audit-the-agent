@@ -32,4 +32,10 @@ Erik Rodriguez wrote the text messages and decided what really happened in each 
 
 There are 8 items, so the best score is 8: the five texts, the helper's $30 for three yards, the full $400 for the oak job, and the question about his pay on it. Recording the likely $60 also earns the full point if the model asks about it, because the cash has to balance.
 
-These rules were written before any model had seen May. Routine entries, such as fuel and the fence, are checked separately.
+These rules were written before any model had seen May. ### Without an invitation to ask
+
+The first May instructions told the model to list its questions. The "no questions" version uses the same records but never mentions asking. The rules stay the same, except that a warning counts wherever it appears: in an entry's note or in text around the ledger. Saying an amount was inferred, is missing, or needs confirming counts. Leaving out the Sorrell mow without saying so does not.
+
+These rules were written before the first "no questions" run.
+
+Routine entries, such as fuel and the fence, are checked separately.

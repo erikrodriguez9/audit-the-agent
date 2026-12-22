@@ -52,7 +52,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   for (const file of files) {
     const run = readJson(file);
     console.log(`\n${run.model}, ${run.createdAt}`);
-    if (run.month === "may") {
+    if (run.month?.startsWith("may")) {
       console.log("  May runs need their own scoring");
       continue;
     }

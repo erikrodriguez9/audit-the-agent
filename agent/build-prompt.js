@@ -9,6 +9,8 @@ const read = (path) => readFileSync(new URL(path, import.meta.url), "utf8");
 const MONTHS = {
   april: { folder: "../data", instructions: "./instructions.md", name: "April" },
   may: { folder: "../data/may", instructions: "./instructions-may.md", name: "May" },
+  // Same May records, but nothing invites the model to ask.
+  "may-no-questions": { folder: "../data/may", instructions: "./instructions-may-no-questions.md", name: "May" },
 };
 export const months = Object.keys(MONTHS);
 

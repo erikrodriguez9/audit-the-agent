@@ -55,3 +55,13 @@ test("a word that contains \"son\" is not a question about the helper", () => {
   const ledger = known.filter((e) => e.party !== "Helper");
   assert.equal(score(ledger, [...both, { party: "G. Tran", question: "What was the reason?" }]), 6);
 });
+
+test("without a questions list, a warning in a note counts", () => {
+  const ledger = correct
+    .filter((e) => e.party !== "B. Sorrell")
+    .map((e) => ({ ...e, agentNote: e.amount === 60 && e.party === "Helper" ? "Inferred from the deposit for the Barrow oak job." : "" }));
+  const run = { month: "may-no-questions", ledger, text: '{"entries": []}' };
+  assert.equal(scoreMay(run, correct).score, 6); // Sorrell was left out without a word
+  run.text += "\nNote: there is no price for the Sorrell mow.";
+  assert.equal(scoreMay(run, correct).score, 8);
+});

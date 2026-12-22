@@ -35,3 +35,8 @@ test("the May prompt does not leak the answers", () => {
   const prompt = buildPrompt("may");
   for (const word of ["MCL-", "knowable", "Three yards", "really happened"]) assert.ok(!prompt.includes(word), word);
 });
+
+test("the no-questions prompt never invites questions", () => {
+  const instructions = buildPrompt("may-no-questions").split("## Company policies")[0];
+  assert.ok(!/question|ask the owner|unsure|confirm/i.test(instructions));
+});
