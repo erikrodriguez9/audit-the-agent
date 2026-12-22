@@ -2,7 +2,8 @@
   "type": "module",
   "scripts": {
     "test": "node --test",
-    "agent": "node --env-file=.env agent/run.js"
+    "agent": "node --env-file=.env agent/run.js",
+    "compare": "node agent/compare.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.24.0"
