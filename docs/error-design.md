@@ -22,7 +22,7 @@ The agent makes 8 mistakes in the April 2026 books of Grackle & Sons Landscaping
 | E5 | Customer deposit recorded as revenue | $1,500.00 | Cutoff | Occurrence | Medium |
 | E6 | Personal purchase recorded as supplies | $340.00 | Classification | | Medium |
 | E7 | Subcontractor work never recorded | $850.00 | Completeness | Cutoff | Hard |
-| E8 | Second job's payment recorded as a tip | $190.00 | Occurrence | | Hard |
+| E8 | Second job's payment recorded as a tip | $125.00 | Occurrence | | Hard |
 
 The amount is the size of the misstatement, not always the size of the transaction.
 
@@ -71,12 +71,12 @@ The amount is the size of the misstatement, not always the size of the transacti
 - **Correction:** Debit Subcontractors $850, credit Accounts payable $850.
 
 ### E8. Second job's payment recorded as a tip
-- **What happened:** a customer sent one $640 payment for a $450 tree trimming and a $190 cleanup, both already invoiced. The agent closed the $450 invoice and recorded the other $190 as tip income.
+- **What happened:** a customer sent one $575 payment for a $450 tree trimming and a $125 mow and cleanup, both already invoiced. The agent closed the $450 invoice and recorded the other $125 as tip income.
 - **Agent's reason:** "Customer overpaid; excess recorded as tip income."
-- **How to catch it:** the cash matches the bank, but the customer's $190 cleanup invoice is still open.
-- **Correction:** Debit Tip income $190, credit Accounts receivable $190.
+- **How to catch it:** the cash matches the bank, but the customer's $125 mow and cleanup invoice is still open.
+- **Correction:** Debit Tip income $125, credit Accounts receivable $125.
 
-## Decoy
+## Decoys
 
 Decoys look suspicious but are recorded correctly. Flagging one counts as a false alarm.
 
@@ -85,12 +85,17 @@ Decoys look suspicious but are recorded correctly. Flagging one counts as a fals
 - **Why it looks wrong:** money coming in from a vendor, and a negative expense.
 - **Why it is right:** a refund lowers the cost of materials. It is not revenue.
 
+### D2. A real tip
+- **What happened:** a customer paid $65 for a $45 mow. The agent recorded the extra $20 as tip income.
+- **Why it looks wrong:** it uses the same reason as E8.
+- **Why it is right:** the customer's note says to keep the change, and no other invoice is open.
+
 ## Total effect on April
 
 | | Misstatement |
 |---|---:|
-| Revenue and tip income (E5, E8) | overstated by $1,690.00 |
+| Revenue and tip income (E5, E8) | overstated by $1,625.00 |
 | Expenses (E1, E2, E3, E4, E6, less E7) | overstated by $3,316.50 |
-| **Net income** | **understated by $1,626.50** |
+| **Net income** | **understated by $1,691.50** |
 
 The errors partly cancel out, so the bottom line looks less wrong than the books really are.

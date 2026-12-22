@@ -2,7 +2,7 @@
 
 A browser game where an AI agent keeps the books and you audit its work.
 
-**Status:** in development. Scope is set; data is next.
+**Status:** in development. Scope, error design, and data are done; scoring is next.
 
 ## The idea
 
@@ -60,12 +60,16 @@ You can test in both directions:
 
 - [x] Scope
 - [x] Error design and answer key
-- [ ] Transaction and evidence data
+- [x] Transaction and evidence data
 - [ ] Scoring
 - [ ] Playable version
 - [ ] Playtest
 - [ ] Publish on GitHub Pages
 - [ ] Live AI agent (later)
+
+## How it was built
+
+Erik Rodriguez came up with several of the planted errors, set the job pricing, and made the final design decisions. Claude, an AI model by Anthropic, suggested the concept and drafted the documentation, data, and code under his direction.
 
 ---
 
