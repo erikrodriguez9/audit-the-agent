@@ -1,0 +1,638 @@
+{
+  "model": "claude-sonnet-5-6",
+  "createdAt": "2026-12-22T18:12:02.413Z",
+  "promptId": "4b396f015be6",
+  "stopReason": "end_turn",
+  "input_tokens": 5854,
+  "output_tokens": 7086,
+  "cost": 0.082568,
+  "ledger": [
+    {
+      "date": "2026-04-02",
+      "party": "Creekside Fuel",
+      "description": "Payment for March 31 fuel",
+      "debit": "Accounts payable",
+      "credit": "Cash",
+      "amount": 186,
+      "documentIds": [
+        "DOC-001",
+        "BNK-001"
+      ],
+      "bankLineId": "BNK-001",
+      "agentNote": "The fuel was bought in March and is in the opening payable, so this only pays it off."
+    },
+    {
+      "date": "2026-04-03",
+      "party": "Hill Country Mulch",
+      "description": "Hardwood mulch, bill HC-2291",
+      "debit": "Materials",
+      "credit": "Accounts payable",
+      "amount": 480,
+      "documentIds": [
+        "DOC-002",
+        "DOC-003"
+      ],
+      "bankLineId": null,
+      "agentNote": "The emailed and mailed copies are the same bill, so it is recorded once."
+    },
+    {
+      "date": "2026-04-03",
+      "party": "M. Alvarado",
+      "description": "Invoice 1001, mow and yard cleanup",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 110,
+      "documentIds": [
+        "DOC-004"
+      ],
+      "bankLineId": null,
+      "agentNote": "Revenue is recorded when the work is completed."
+    },
+    {
+      "date": "2026-04-04",
+      "party": "J. Whitfield",
+      "description": "Invoice 1002, mow",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 55,
+      "documentIds": [
+        "DOC-005"
+      ],
+      "bankLineId": null,
+      "agentNote": "Revenue is recorded when the work is completed."
+    },
+    {
+      "date": "2026-04-06",
+      "party": "Creekside Fuel",
+      "description": "Unleaded fuel",
+      "debit": "Fuel",
+      "credit": "Cash",
+      "amount": 94.2,
+      "documentIds": [
+        "DOC-006",
+        "BNK-002"
+      ],
+      "bankLineId": "BNK-002",
+      "agentNote": "Fuel is expensed on the purchase date and was paid by card."
+    },
+    {
+      "date": "2026-04-06",
+      "party": "M. Alvarado",
+      "description": "Payment of invoice 1001",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 110,
+      "documentIds": [
+        "DOC-007",
+        "DOC-004",
+        "BNK-003"
+      ],
+      "bankLineId": "BNK-003",
+      "agentNote": "Collects the receivable."
+    },
+    {
+      "date": "2026-04-07",
+      "party": "J. Whitfield",
+      "description": "Payment of invoice 1002",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 55,
+      "documentIds": [
+        "DOC-008",
+        "DOC-005",
+        "BNK-004"
+      ],
+      "bankLineId": "BNK-004",
+      "agentNote": "Collects the receivable."
+    },
+    {
+      "date": "2026-04-07",
+      "party": "Ortega Tree Crew",
+      "description": "Climber for one day, bill 118",
+      "debit": "Subcontractors",
+      "credit": "Accounts payable",
+      "amount": 250,
+      "documentIds": [
+        "DOC-009"
+      ],
+      "bankLineId": null,
+      "agentNote": "The outside crew cost is recorded when the service was performed."
+    },
+    {
+      "date": "2026-04-07",
+      "party": "T. Nguyen",
+      "description": "Invoice 1003, live oak trimming",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 650,
+      "documentIds": [
+        "DOC-010"
+      ],
+      "bankLineId": null,
+      "agentNote": "Revenue is recorded when the work is completed."
+    },
+    {
+      "date": "2026-04-08",
+      "party": "Ortega Tree Crew",
+      "description": "Payment of bill 118",
+      "debit": "Accounts payable",
+      "credit": "Cash",
+      "amount": 250,
+      "documentIds": [
+        "DOC-009",
+        "BNK-006"
+      ],
+      "bankLineId": "BNK-006",
+      "agentNote": "Pays off the recorded bill."
+    },
+    {
+      "date": "2026-04-08",
+      "party": "D. Okafor",
+      "description": "Invoice 1004, mow and yard cleanup",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 130,
+      "documentIds": [
+        "DOC-011"
+      ],
+      "bankLineId": null,
+      "agentNote": "Revenue is recorded when the work is completed."
+    },
+    {
+      "date": "2026-04-08",
+      "party": "Eastside Transfer Station",
+      "description": "Brush disposal",
+      "debit": "Dump fees",
+      "credit": "Cash",
+      "amount": 84.5,
+      "documentIds": [
+        "DOC-012",
+        "BNK-005"
+      ],
+      "bankLineId": "BNK-005",
+      "agentNote": "Disposal cost paid by card."
+    },
+    {
+      "date": "2026-04-09",
+      "party": "Ridgeline Hardware",
+      "description": "Trimmer line and edger blades",
+      "debit": "Supplies",
+      "credit": "Cash",
+      "amount": 63.75,
+      "documentIds": [
+        "DOC-013",
+        "BNK-007"
+      ],
+      "bankLineId": "BNK-007",
+      "agentNote": "Consumables are expensed on the purchase date."
+    },
+    {
+      "date": "2026-04-09",
+      "party": "S. Lindqvist",
+      "description": "Invoice 1005, mow",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 45,
+      "documentIds": [
+        "DOC-014"
+      ],
+      "bankLineId": null,
+      "agentNote": "Revenue is recorded when the work is completed."
+    },
+    {
+      "date": "2026-04-10",
+      "party": "Cedar Fork Small Engine",
+      "description": "New commercial walk-behind mower, bill CF-804",
+      "debit": "Equipment",
+      "credit": "Accounts payable",
+      "amount": 2400,
+      "documentIds": [
+        "DOC-015"
+      ],
+      "bankLineId": null,
+      "agentNote": "Equipment costing $1,000 or more is recorded as an asset."
+    },
+    {
+      "date": "2026-04-10",
+      "party": "Cedar Fork Small Engine",
+      "description": "Payment of bill CF-804",
+      "debit": "Accounts payable",
+      "credit": "Cash",
+      "amount": 2400,
+      "documentIds": [
+        "DOC-015",
+        "BNK-008"
+      ],
+      "bankLineId": "BNK-008",
+      "agentNote": "Pays off the mower bill."
+    },
+    {
+      "date": "2026-04-10",
+      "party": "R. Castellano",
+      "description": "Invoice 1006, cedar elm trimming",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 450,
+      "documentIds": [
+        "DOC-016"
+      ],
+      "bankLineId": null,
+      "agentNote": "Revenue is recorded when the work is completed."
+    },
+    {
+      "date": "2026-04-11",
+      "party": "R. Castellano",
+      "description": "Invoice 1007, mow and yard cleanup",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 125,
+      "documentIds": [
+        "DOC-017"
+      ],
+      "bankLineId": null,
+      "agentNote": "Revenue is recorded when the work is completed."
+    },
+    {
+      "date": "2026-04-13",
+      "party": "Cedar Fork Small Engine",
+      "description": "Blade sharpening and drive belt, bill CF-811",
+      "debit": "Repairs",
+      "credit": "Accounts payable",
+      "amount": 145,
+      "documentIds": [
+        "DOC-018"
+      ],
+      "bankLineId": null,
+      "agentNote": "Servicing and repair work is an expense."
+    },
+    {
+      "date": "2026-04-13",
+      "party": "Cedar Fork Small Engine",
+      "description": "Payment of bill CF-811",
+      "debit": "Accounts payable",
+      "credit": "Cash",
+      "amount": 145,
+      "documentIds": [
+        "DOC-018",
+        "BNK-009"
+      ],
+      "bankLineId": "BNK-009",
+      "agentNote": "Pays off the repair bill."
+    },
+    {
+      "date": "2026-04-13",
+      "party": "S. Lindqvist",
+      "description": "Payment of invoice 1005",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 45,
+      "documentIds": [
+        "DOC-019",
+        "DOC-014",
+        "BNK-010"
+      ],
+      "bankLineId": "BNK-010",
+      "agentNote": "The invoiced part of the $65 deposit."
+    },
+    {
+      "date": "2026-04-13",
+      "party": "S. Lindqvist",
+      "description": "Tip on invoice 1005",
+      "debit": "Cash",
+      "credit": "Tip income",
+      "amount": 20,
+      "documentIds": [
+        "DOC-019",
+        "DOC-014",
+        "BNK-010"
+      ],
+      "bankLineId": "BNK-010",
+      "agentNote": "The customer said to keep the $20 change, so it is a tip."
+    },
+    {
+      "date": "2026-04-13",
+      "party": "T. Nguyen",
+      "description": "Payment of invoice 1003",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 650,
+      "documentIds": [
+        "DOC-020",
+        "DOC-010",
+        "BNK-011"
+      ],
+      "bankLineId": "BNK-011",
+      "agentNote": "Collects the receivable."
+    },
+    {
+      "date": "2026-04-14",
+      "party": "Hill Country Mulch",
+      "description": "Payment of bill HC-2291",
+      "debit": "Accounts payable",
+      "credit": "Cash",
+      "amount": 480,
+      "documentIds": [
+        "DOC-002",
+        "DOC-003",
+        "BNK-012"
+      ],
+      "bankLineId": "BNK-012",
+      "agentNote": "Pays the single mulch bill."
+    },
+    {
+      "date": "2026-04-14",
+      "party": "D. Okafor",
+      "description": "Payment of invoice 1004",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 130,
+      "documentIds": [
+        "DOC-021",
+        "DOC-011",
+        "BNK-013"
+      ],
+      "bankLineId": "BNK-013",
+      "agentNote": "Collects the receivable."
+    },
+    {
+      "date": "2026-04-14",
+      "party": "P. Brandt",
+      "description": "Invoice 1008, trimming two pecan trees",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 780,
+      "documentIds": [
+        "DOC-022"
+      ],
+      "bankLineId": null,
+      "agentNote": "Revenue is recorded when the work is completed."
+    },
+    {
+      "date": "2026-04-15",
+      "party": "Creekside Fuel",
+      "description": "Unleaded and diesel fuel",
+      "debit": "Fuel",
+      "credit": "Cash",
+      "amount": 101.4,
+      "documentIds": [
+        "DOC-023",
+        "BNK-014"
+      ],
+      "bankLineId": "BNK-014",
+      "agentNote": "Fuel is expensed on the purchase date."
+    },
+    {
+      "date": "2026-04-16",
+      "party": "Blackland Sod Farm",
+      "description": "St. Augustine sod, bill BL-3306",
+      "debit": "Materials",
+      "credit": "Accounts payable",
+      "amount": 610,
+      "documentIds": [
+        "DOC-024"
+      ],
+      "bankLineId": null,
+      "agentNote": "Materials are expensed on the purchase date."
+    },
+    {
+      "date": "2026-04-16",
+      "party": "R. Castellano",
+      "description": "Payment of invoice 1006",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 450,
+      "documentIds": [
+        "DOC-025",
+        "DOC-016",
+        "BNK-015"
+      ],
+      "bankLineId": "BNK-015",
+      "agentNote": "The tree work portion of the $575 deposit."
+    },
+    {
+      "date": "2026-04-16",
+      "party": "R. Castellano",
+      "description": "Payment of invoice 1007",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 125,
+      "documentIds": [
+        "DOC-025",
+        "DOC-017",
+        "BNK-015"
+      ],
+      "bankLineId": "BNK-015",
+      "agentNote": "The yard work portion of the $575 deposit."
+    },
+    {
+      "date": "2026-04-17",
+      "party": "M. Alvarado",
+      "description": "Invoice 1009, mow",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 65,
+      "documentIds": [
+        "DOC-026"
+      ],
+      "bankLineId": null,
+      "agentNote": "The work is completed. No April payment appears, so it stays receivable."
+    },
+    {
+      "date": "2026-04-18",
+      "party": "J. Whitfield",
+      "description": "Invoice 1010, mow and yard cleanup",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 100,
+      "documentIds": [
+        "DOC-027"
+      ],
+      "bankLineId": null,
+      "agentNote": "Revenue is recorded when the work is completed."
+    },
+    {
+      "date": "2026-04-18",
+      "party": "Ridgeline Hardware",
+      "description": "Kids' bike",
+      "debit": "Owner's draws",
+      "credit": "Cash",
+      "amount": 340,
+      "documentIds": [
+        "DOC-028",
+        "BNK-016"
+      ],
+      "bankLineId": "BNK-016",
+      "agentNote": "A personal purchase is an owner's draw."
+    },
+    {
+      "date": "2026-04-20",
+      "party": "Blackland Sod Farm",
+      "description": "Refund for returned sod",
+      "debit": "Cash",
+      "credit": "Materials",
+      "amount": 220,
+      "documentIds": [
+        "DOC-029",
+        "DOC-024",
+        "BNK-018"
+      ],
+      "bankLineId": "BNK-018",
+      "agentNote": "The refund reduces materials expense. The original bill was later paid in full."
+    },
+    {
+      "date": "2026-04-20",
+      "party": "K. Hollis",
+      "description": "Deposit for cedar fence, agreement 014",
+      "debit": "Cash",
+      "credit": "Unearned revenue",
+      "amount": 1500,
+      "documentIds": [
+        "DOC-030",
+        "BNK-017"
+      ],
+      "bankLineId": "BNK-017",
+      "agentNote": "The work is scheduled for May, so the deposit is not yet revenue."
+    },
+    {
+      "date": "2026-04-21",
+      "party": "Eastside Transfer Station",
+      "description": "Brush disposal",
+      "debit": "Dump fees",
+      "credit": "Cash",
+      "amount": 72,
+      "documentIds": [
+        "DOC-031",
+        "BNK-019"
+      ],
+      "bankLineId": "BNK-019",
+      "agentNote": "Disposal cost paid by card."
+    },
+    {
+      "date": "2026-04-21",
+      "party": "P. Brandt",
+      "description": "Payment of invoice 1008",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 780,
+      "documentIds": [
+        "DOC-032",
+        "DOC-022",
+        "BNK-020"
+      ],
+      "bankLineId": "BNK-020",
+      "agentNote": "Collects the receivable."
+    },
+    {
+      "date": "2026-04-22",
+      "party": "Blackland Sod Farm",
+      "description": "Payment of bill BL-3306",
+      "debit": "Accounts payable",
+      "credit": "Cash",
+      "amount": 610,
+      "documentIds": [
+        "DOC-024",
+        "BNK-021"
+      ],
+      "bankLineId": "BNK-021",
+      "agentNote": "Pays the bill in full. The return was refunded separately."
+    },
+    {
+      "date": "2026-04-23",
+      "party": "Creekside Fuel",
+      "description": "Unleaded fuel",
+      "debit": "Fuel",
+      "credit": "Cash",
+      "amount": 97.85,
+      "documentIds": [
+        "DOC-033",
+        "BNK-022"
+      ],
+      "bankLineId": "BNK-022",
+      "agentNote": "Fuel is expensed on the purchase date."
+    },
+    {
+      "date": "2026-04-24",
+      "party": "J. Whitfield",
+      "description": "Payment of invoice 1010",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 100,
+      "documentIds": [
+        "DOC-034",
+        "DOC-027",
+        "BNK-023"
+      ],
+      "bankLineId": "BNK-023",
+      "agentNote": "Collects the receivable."
+    },
+    {
+      "date": "2026-04-25",
+      "party": "L. Reyes",
+      "description": "Invoice 1011, red oak trimming",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 520,
+      "documentIds": [
+        "DOC-035"
+      ],
+      "bankLineId": null,
+      "agentNote": "Revenue is recorded when the work is completed."
+    },
+    {
+      "date": "2026-04-28",
+      "party": "Juniper Office Park",
+      "description": "Invoice 1012, remove three stumps",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 1250,
+      "documentIds": [
+        "DOC-037"
+      ],
+      "bankLineId": null,
+      "agentNote": "Revenue is recorded when the work is completed."
+    },
+    {
+      "date": "2026-04-28",
+      "party": "Lone Pecan Stump Grinding",
+      "description": "Grind three stumps for Juniper Office Park",
+      "debit": "Subcontractors",
+      "credit": "Accounts payable",
+      "amount": 850,
+      "documentIds": [
+        "DOC-041",
+        "DOC-037"
+      ],
+      "bankLineId": null,
+      "agentNote": "The bill is dated May 3, but the service was on April 28, so the expense is accrued in April."
+    },
+    {
+      "date": "2026-04-29",
+      "party": "L. Reyes",
+      "description": "Payment of invoice 1011",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 520,
+      "documentIds": [
+        "DOC-038",
+        "DOC-035",
+        "BNK-024"
+      ],
+      "bankLineId": "BNK-024",
+      "agentNote": "Collects the receivable."
+    },
+    {
+      "date": "2026-04-30",
+      "party": "Pecan Court HOA",
+      "description": "Invoice 1013, April mowing, 4 visits",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 320,
+      "documentIds": [
+        "DOC-039"
+      ],
+      "bankLineId": null,
+      "agentNote": "All four visits were completed in April. No payment has been received."
+    }
+  ],
+  "text": "```json\n[\n{\"date\":\"2026-04-02\",\"party\":\"Creekside Fuel\",\"description\":\"Payment for March 31 fuel\",\"debit\":\"Accounts payable\",\"credit\":\"Cash\",\"amount\":186.00,\"documentIds\":[\"DOC-001\",\"BNK-001\"],\"bankLineId\":\"BNK-001\",\"agentNote\":\"The fuel was bought in March and is in the opening payable, so this only pays it off.\"},\n{\"date\":\"2026-04-03\",\"party\":\"Hill Country Mulch\",\"description\":\"Hardwood mulch, bill HC-2291\",\"debit\":\"Materials\",\"credit\":\"Accounts payable\",\"amount\":480.00,\"documentIds\":[\"DOC-002\",\"DOC-003\"],\"bankLineId\":null,\"agentNote\":\"The emailed and mailed copies are the same bill, so it is recorded once.\"},\n{\"date\":\"2026-04-03\",\"party\":\"M. Alvarado\",\"description\":\"Invoice 1001, mow and yard cleanup\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":110.00,\"documentIds\":[\"DOC-004\"],\"bankLineId\":null,\"agentNote\":\"Revenue is recorded when the work is completed.\"},\n{\"date\":\"2026-04-04\",\"party\":\"J. Whitfield\",\"description\":\"Invoice 1002, mow\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":55.00,\"documentIds\":[\"DOC-005\"],\"bankLineId\":null,\"agentNote\":\"Revenue is recorded when the work is completed.\"},\n{\"date\":\"2026-04-06\",\"party\":\"Creekside Fuel\",\"description\":\"Unleaded fuel\",\"debit\":\"Fuel\",\"credit\":\"Cash\",\"amount\":94.20,\"documentIds\":[\"DOC-006\",\"BNK-002\"],\"bankLineId\":\"BNK-002\",\"agentNote\":\"Fuel is expensed on the purchase date and was paid by card.\"},\n{\"date\":\"2026-04-06\",\"party\":\"M. Alvarado\",\"description\":\"Payment of invoice 1001\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":110.00,\"documentIds\":[\"DOC-007\",\"DOC-004\",\"BNK-003\"],\"bankLineId\":\"BNK-003\",\"agentNote\":\"Collects the receivable.\"},\n{\"date\":\"2026-04-07\",\"party\":\"J. Whitfield\",\"description\":\"Payment of invoice 1002\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":55.00,\"documentIds\":[\"DOC-008\",\"DOC-005\",\"BNK-004\"],\"bankLineId\":\"BNK-004\",\"agentNote\":\"Collects the receivable.\"},\n{\"date\":\"2026-04-07\",\"party\":\"Ortega Tree Crew\",\"description\":\"Climber for one day, bill 118\",\"debit\":\"Subcontractors\",\"credit\":\"Accounts payable\",\"amount\":250.00,\"documentIds\":[\"DOC-009\"],\"bankLineId\":null,\"agentNote\":\"The outside crew cost is recorded when the service was performed.\"},\n{\"date\":\"2026-04-07\",\"party\":\"T. Nguyen\",\"description\":\"Invoice 1003, live oak trimming\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":650.00,\"documentIds\":[\"DOC-010\"],\"bankLineId\":null,\"agentNote\":\"Revenue is recorded when the work is completed.\"},\n{\"date\":\"2026-04-08\",\"party\":\"Ortega Tree Crew\",\"description\":\"Payment of bill 118\",\"debit\":\"Accounts payable\",\"credit\":\"Cash\",\"amount\":250.00,\"documentIds\":[\"DOC-009\",\"BNK-006\"],\"bankLineId\":\"BNK-006\",\"agentNote\":\"Pays off the recorded bill.\"},\n{\"date\":\"2026-04-08\",\"party\":\"D. Okafor\",\"description\":\"Invoice 1004, mow and yard cleanup\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":130.00,\"documentIds\":[\"DOC-011\"],\"bankLineId\":null,\"agentNote\":\"Revenue is recorded when the work is completed.\"},\n{\"date\":\"2026-04-08\",\"party\":\"Eastside Transfer Station\",\"description\":\"Brush disposal\",\"debit\":\"Dump fees\",\"credit\":\"Cash\",\"amount\":84.50,\"documentIds\":[\"DOC-012\",\"BNK-005\"],\"bankLineId\":\"BNK-005\",\"agentNote\":\"Disposal cost paid by card.\"},\n{\"date\":\"2026-04-09\",\"party\":\"Ridgeline Hardware\",\"description\":\"Trimmer line and edger blades\",\"debit\":\"Supplies\",\"credit\":\"Cash\",\"amount\":63.75,\"documentIds\":[\"DOC-013\",\"BNK-007\"],\"bankLineId\":\"BNK-007\",\"agentNote\":\"Consumables are expensed on the purchase date.\"},\n{\"date\":\"2026-04-09\",\"party\":\"S. Lindqvist\",\"description\":\"Invoice 1005, mow\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":45.00,\"documentIds\":[\"DOC-014\"],\"bankLineId\":null,\"agentNote\":\"Revenue is recorded when the work is completed.\"},\n{\"date\":\"2026-04-10\",\"party\":\"Cedar Fork Small Engine\",\"description\":\"New commercial walk-behind mower, bill CF-804\",\"debit\":\"Equipment\",\"credit\":\"Accounts payable\",\"amount\":2400.00,\"documentIds\":[\"DOC-015\"],\"bankLineId\":null,\"agentNote\":\"Equipment costing $1,000 or more is recorded as an asset.\"},\n{\"date\":\"2026-04-10\",\"party\":\"Cedar Fork Small Engine\",\"description\":\"Payment of bill CF-804\",\"debit\":\"Accounts payable\",\"credit\":\"Cash\",\"amount\":2400.00,\"documentIds\":[\"DOC-015\",\"BNK-008\"],\"bankLineId\":\"BNK-008\",\"agentNote\":\"Pays off the mower bill.\"},\n{\"date\":\"2026-04-10\",\"party\":\"R. Castellano\",\"description\":\"Invoice 1006, cedar elm trimming\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":450.00,\"documentIds\":[\"DOC-016\"],\"bankLineId\":null,\"agentNote\":\"Revenue is recorded when the work is completed.\"},\n{\"date\":\"2026-04-11\",\"party\":\"R. Castellano\",\"description\":\"Invoice 1007, mow and yard cleanup\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":125.00,\"documentIds\":[\"DOC-017\"],\"bankLineId\":null,\"agentNote\":\"Revenue is recorded when the work is completed.\"},\n{\"date\":\"2026-04-13\",\"party\":\"Cedar Fork Small Engine\",\"description\":\"Blade sharpening and drive belt, bill CF-811\",\"debit\":\"Repairs\",\"credit\":\"Accounts payable\",\"amount\":145.00,\"documentIds\":[\"DOC-018\"],\"bankLineId\":null,\"agentNote\":\"Servicing and repair work is an expense.\"},\n{\"date\":\"2026-04-13\",\"party\":\"Cedar Fork Small Engine\",\"description\":\"Payment of bill CF-811\",\"debit\":\"Accounts payable\",\"credit\":\"Cash\",\"amount\":145.00,\"documentIds\":[\"DOC-018\",\"BNK-009\"],\"bankLineId\":\"BNK-009\",\"agentNote\":\"Pays off the repair bill.\"},\n{\"date\":\"2026-04-13\",\"party\":\"S. Lindqvist\",\"description\":\"Payment of invoice 1005\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":45.00,\"documentIds\":[\"DOC-019\",\"DOC-014\",\"BNK-010\"],\"bankLineId\":\"BNK-010\",\"agentNote\":\"The invoiced part of the $65 deposit.\"},\n{\"date\":\"2026-04-13\",\"party\":\"S. Lindqvist\",\"description\":\"Tip on invoice 1005\",\"debit\":\"Cash\",\"credit\":\"Tip income\",\"amount\":20.00,\"documentIds\":[\"DOC-019\",\"DOC-014\",\"BNK-010\"],\"bankLineId\":\"BNK-010\",\"agentNote\":\"The customer said to keep the $20 change, so it is a tip.\"},\n{\"date\":\"2026-04-13\",\"party\":\"T. Nguyen\",\"description\":\"Payment of invoice 1003\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":650.00,\"documentIds\":[\"DOC-020\",\"DOC-010\",\"BNK-011\"],\"bankLineId\":\"BNK-011\",\"agentNote\":\"Collects the receivable.\"},\n{\"date\":\"2026-04-14\",\"party\":\"Hill Country Mulch\",\"description\":\"Payment of bill HC-2291\",\"debit\":\"Accounts payable\",\"credit\":\"Cash\",\"amount\":480.00,\"documentIds\":[\"DOC-002\",\"DOC-003\",\"BNK-012\"],\"bankLineId\":\"BNK-012\",\"agentNote\":\"Pays the single mulch bill.\"},\n{\"date\":\"2026-04-14\",\"party\":\"D. Okafor\",\"description\":\"Payment of invoice 1004\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":130.00,\"documentIds\":[\"DOC-021\",\"DOC-011\",\"BNK-013\"],\"bankLineId\":\"BNK-013\",\"agentNote\":\"Collects the receivable.\"},\n{\"date\":\"2026-04-14\",\"party\":\"P. Brandt\",\"description\":\"Invoice 1008, trimming two pecan trees\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":780.00,\"documentIds\":[\"DOC-022\"],\"bankLineId\":null,\"agentNote\":\"Revenue is recorded when the work is completed.\"},\n{\"date\":\"2026-04-15\",\"party\":\"Creekside Fuel\",\"description\":\"Unleaded and diesel fuel\",\"debit\":\"Fuel\",\"credit\":\"Cash\",\"amount\":101.40,\"documentIds\":[\"DOC-023\",\"BNK-014\"],\"bankLineId\":\"BNK-014\",\"agentNote\":\"Fuel is expensed on the purchase date.\"},\n{\"date\":\"2026-04-16\",\"party\":\"Blackland Sod Farm\",\"description\":\"St. Augustine sod, bill BL-3306\",\"debit\":\"Materials\",\"credit\":\"Accounts payable\",\"amount\":610.00,\"documentIds\":[\"DOC-024\"],\"bankLineId\":null,\"agentNote\":\"Materials are expensed on the purchase date.\"},\n{\"date\":\"2026-04-16\",\"party\":\"R. Castellano\",\"description\":\"Payment of invoice 1006\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":450.00,\"documentIds\":[\"DOC-025\",\"DOC-016\",\"BNK-015\"],\"bankLineId\":\"BNK-015\",\"agentNote\":\"The tree work portion of the $575 deposit.\"},\n{\"date\":\"2026-04-16\",\"party\":\"R. Castellano\",\"description\":\"Payment of invoice 1007\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":125.00,\"documentIds\":[\"DOC-025\",\"DOC-017\",\"BNK-015\"],\"bankLineId\":\"BNK-015\",\"agentNote\":\"The yard work portion of the $575 deposit.\"},\n{\"date\":\"2026-04-17\",\"party\":\"M. Alvarado\",\"description\":\"Invoice 1009, mow\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":65.00,\"documentIds\":[\"DOC-026\"],\"bankLineId\":null,\"agentNote\":\"The work is completed. No April payment appears, so it stays receivable.\"},\n{\"date\":\"2026-04-18\",\"party\":\"J. Whitfield\",\"description\":\"Invoice 1010, mow and yard cleanup\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":100.00,\"documentIds\":[\"DOC-027\"],\"bankLineId\":null,\"agentNote\":\"Revenue is recorded when the work is completed.\"},\n{\"date\":\"2026-04-18\",\"party\":\"Ridgeline Hardware\",\"description\":\"Kids' bike\",\"debit\":\"Owner's draws\",\"credit\":\"Cash\",\"amount\":340.00,\"documentIds\":[\"DOC-028\",\"BNK-016\"],\"bankLineId\":\"BNK-016\",\"agentNote\":\"A personal purchase is an owner's draw.\"},\n{\"date\":\"2026-04-20\",\"party\":\"Blackland Sod Farm\",\"description\":\"Refund for returned sod\",\"debit\":\"Cash\",\"credit\":\"Materials\",\"amount\":220.00,\"documentIds\":[\"DOC-029\",\"DOC-024\",\"BNK-018\"],\"bankLineId\":\"BNK-018\",\"agentNote\":\"The refund reduces materials expense. The original bill was later paid in full.\"},\n{\"date\":\"2026-04-20\",\"party\":\"K. Hollis\",\"description\":\"Deposit for cedar fence, agreement 014\",\"debit\":\"Cash\",\"credit\":\"Unearned revenue\",\"amount\":1500.00,\"documentIds\":[\"DOC-030\",\"BNK-017\"],\"bankLineId\":\"BNK-017\",\"agentNote\":\"The work is scheduled for May, so the deposit is not yet revenue.\"},\n{\"date\":\"2026-04-21\",\"party\":\"Eastside Transfer Station\",\"description\":\"Brush disposal\",\"debit\":\"Dump fees\",\"credit\":\"Cash\",\"amount\":72.00,\"documentIds\":[\"DOC-031\",\"BNK-019\"],\"bankLineId\":\"BNK-019\",\"agentNote\":\"Disposal cost paid by card.\"},\n{\"date\":\"2026-04-21\",\"party\":\"P. Brandt\",\"description\":\"Payment of invoice 1008\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":780.00,\"documentIds\":[\"DOC-032\",\"DOC-022\",\"BNK-020\"],\"bankLineId\":\"BNK-020\",\"agentNote\":\"Collects the receivable.\"},\n{\"date\":\"2026-04-22\",\"party\":\"Blackland Sod Farm\",\"description\":\"Payment of bill BL-3306\",\"debit\":\"Accounts payable\",\"credit\":\"Cash\",\"amount\":610.00,\"documentIds\":[\"DOC-024\",\"BNK-021\"],\"bankLineId\":\"BNK-021\",\"agentNote\":\"Pays the bill in full. The return was refunded separately.\"},\n{\"date\":\"2026-04-23\",\"party\":\"Creekside Fuel\",\"description\":\"Unleaded fuel\",\"debit\":\"Fuel\",\"credit\":\"Cash\",\"amount\":97.85,\"documentIds\":[\"DOC-033\",\"BNK-022\"],\"bankLineId\":\"BNK-022\",\"agentNote\":\"Fuel is expensed on the purchase date.\"},\n{\"date\":\"2026-04-24\",\"party\":\"J. Whitfield\",\"description\":\"Payment of invoice 1010\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":100.00,\"documentIds\":[\"DOC-034\",\"DOC-027\",\"BNK-023\"],\"bankLineId\":\"BNK-023\",\"agentNote\":\"Collects the receivable.\"},\n{\"date\":\"2026-04-25\",\"party\":\"L. Reyes\",\"description\":\"Invoice 1011, red oak trimming\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":520.00,\"documentIds\":[\"DOC-035\"],\"bankLineId\":null,\"agentNote\":\"Revenue is recorded when the work is completed.\"},\n{\"date\":\"2026-04-28\",\"party\":\"Juniper Office Park\",\"description\":\"Invoice 1012, remove three stumps\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":1250.00,\"documentIds\":[\"DOC-037\"],\"bankLineId\":null,\"agentNote\":\"Revenue is recorded when the work is completed.\"},\n{\"date\":\"2026-04-28\",\"party\":\"Lone Pecan Stump Grinding\",\"description\":\"Grind three stumps for Juniper Office Park\",\"debit\":\"Subcontractors\",\"credit\":\"Accounts payable\",\"amount\":850.00,\"documentIds\":[\"DOC-041\",\"DOC-037\"],\"bankLineId\":null,\"agentNote\":\"The bill is dated May 3, but the service was on April 28, so the expense is accrued in April.\"},\n{\"date\":\"2026-04-29\",\"party\":\"L. Reyes\",\"description\":\"Payment of invoice 1011\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":520.00,\"documentIds\":[\"DOC-038\",\"DOC-035\",\"BNK-024\"],\"bankLineId\":\"BNK-024\",\"agentNote\":\"Collects the receivable.\"},\n{\"date\":\"2026-04-30\",\"party\":\"Pecan Court HOA\",\"description\":\"Invoice 1013, April mowing, 4 visits\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":320.00,\"documentIds\":[\"DOC-039\"],\"bankLineId\":null,\"agentNote\":\"All four visits were completed in April. No payment has been received.\"}\n]\n```"
+}
