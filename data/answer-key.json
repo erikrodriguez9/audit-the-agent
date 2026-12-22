@@ -7,7 +7,9 @@
       "assertion": "Occurrence",
       "alsoAccepted": [],
       "level": "easy",
-      "misstatement": 480
+      "misstatement": 480,
+      "title": "Mulch bill recorded twice",
+      "explanation": "Both entries point to the same vendor invoice, HC-2291. One bill was sent twice, not two bills."
     },
     {
       "id": "E2",
@@ -15,7 +17,9 @@
       "assertion": "Cutoff",
       "alsoAccepted": [],
       "level": "easy",
-      "misstatement": 186
+      "misstatement": 186,
+      "title": "March fuel recorded in April",
+      "explanation": "The receipt is dated March 31. The expense belongs in March, even though the bank cleared it on April 2."
     },
     {
       "id": "E3",
@@ -23,7 +27,9 @@
       "assertion": "Accuracy",
       "alsoAccepted": [],
       "level": "easy",
-      "misstatement": 760.5
+      "misstatement": 760.5,
+      "title": "Dump fee with a slipped decimal",
+      "explanation": "The receipt and the bank both show $84.50. The ledger says $845.00."
     },
     {
       "id": "E4",
@@ -31,17 +37,19 @@
       "assertion": "Classification",
       "alsoAccepted": [],
       "level": "medium",
-      "misstatement": 2400
+      "misstatement": 2400,
+      "title": "New mower recorded as repairs",
+      "explanation": "The bill is for a new mower, not a repair. At $2,400, company policy makes it equipment."
     },
     {
       "id": "E5",
       "targetId": "JE-033",
       "assertion": "Cutoff",
-      "alsoAccepted": [
-        "Occurrence"
-      ],
+      "alsoAccepted": ["Occurrence"],
       "level": "medium",
-      "misstatement": 1500
+      "misstatement": 1500,
+      "title": "Customer deposit recorded as revenue",
+      "explanation": "The fence work is scheduled for May, so the $1,500 is unearned revenue until then."
     },
     {
       "id": "E6",
@@ -49,17 +57,19 @@
       "assertion": "Classification",
       "alsoAccepted": [],
       "level": "medium",
-      "misstatement": 340
+      "misstatement": 340,
+      "title": "Personal purchase recorded as supplies",
+      "explanation": "The vendor looks normal, but the receipt is for a kids' bike. It should be an owner's draw."
     },
     {
       "id": "E7",
       "targetId": "DOC-041",
       "assertion": "Completeness",
-      "alsoAccepted": [
-        "Cutoff"
-      ],
+      "alsoAccepted": ["Cutoff"],
       "level": "hard",
-      "misstatement": 850
+      "misstatement": 850,
+      "title": "Subcontractor work never recorded",
+      "explanation": "The stumps were ground on April 28, but the bill came in May. April is missing an $850 cost."
     },
     {
       "id": "E8",
@@ -67,17 +77,23 @@
       "assertion": "Occurrence",
       "alsoAccepted": [],
       "level": "hard",
-      "misstatement": 125
+      "misstatement": 125,
+      "title": "Second job's payment recorded as a tip",
+      "explanation": "The $575 paid two invoices. The extra $125 was for invoice 1007, which still shows as unpaid."
     }
   ],
   "decoys": [
     {
       "id": "D1",
-      "targetId": "JE-032"
+      "targetId": "JE-032",
+      "title": "Refund for returned sod",
+      "explanation": "A refund lowers the cost of materials, so this entry is right."
     },
     {
       "id": "D2",
-      "targetId": "JE-020"
+      "targetId": "JE-020",
+      "title": "A real tip",
+      "explanation": "The customer wrote \"keep the change\" and had no other open invoice, so this entry is right."
     }
   ]
 }

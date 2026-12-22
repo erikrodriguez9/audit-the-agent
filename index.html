@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit the Agent</title>
+  <meta name="description" content="An AI agent keeps the books. You audit its work.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-view="software">
+  <header class="topbar">
+    <div class="brand">
+      <h1>Audit the Agent</h1>
+      <p id="company"></p>
+    </div>
+    <div class="counts" aria-live="polite">
+      <p><strong id="checks-left">15</strong> checks left</p>
+      <p><strong id="finding-count">0</strong> findings</p>
+    </div>
+    <div class="actions">
+      <button id="view-toggle" class="button quiet" type="button"></button>
+      <button id="open-briefing" class="button quiet" type="button">Briefing</button>
+      <button id="open-submit" class="button primary" type="button">Submit audit</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="workspace">
+      <section class="records" aria-label="Records">
+        <div id="tabs" class="tabs" role="group" aria-label="Choose records"></div>
+        <div id="list" class="list"></div>
+      </section>
+      <section id="detail" class="detail" aria-label="Selected item" tabindex="-1"></section>
+    </div>
+    <section id="results" class="results" tabindex="-1" hidden></section>
+  </main>
+
+  <dialog id="briefing" aria-labelledby="briefing-title">
+    <h2 id="briefing-title">The agent closed April. Check its work.</h2>
+    <p id="briefing-text"></p>
+    <h3>Company policies</h3>
+    <ul id="policies"></ul>
+    <h3>What can go wrong</h3>
+    <dl id="assertions"></dl>
+    <form method="dialog"><button class="button primary">Go to the books</button></form>
+  </dialog>
+
+  <dialog id="submit-dialog" aria-labelledby="submit-title">
+    <h2 id="submit-title">Submit your audit?</h2>
+    <p id="submit-text"></p>
+    <form method="dialog" class="row">
+      <button class="button quiet" value="cancel">Keep auditing</button>
+      <button class="button primary" value="submit">Submit audit</button>
+    </form>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

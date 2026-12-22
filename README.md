@@ -2,7 +2,7 @@
 
 A browser game where an AI agent keeps the books and you audit its work.
 
-**Status:** in development. Scope, error design, and data are done; scoring is next.
+**Status:** in development. The first playable version is done; playtesting is next.
 
 ## The idea
 
@@ -40,6 +40,20 @@ You can test in both directions:
 - **Ledger to evidence:** did this recorded transaction really happen?
 - **Evidence to ledger:** did something happen that was never recorded?
 
+You can only flag an item after opening its evidence. Errors are worth 1, 2, or 3 points by difficulty, and flagging something that is right costs half a point.
+
+Switch between **software view** and **desk view** at any time. It's the same audit either way.
+
+## Run it on your computer
+
+The game loads its data files, so it needs a local web server:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open <http://localhost:8000>. To run the scoring tests, use `npm test`.
+
 ## Audit assertions
 
 | Assertion | Question it answers |
@@ -61,15 +75,15 @@ You can test in both directions:
 - [x] Scope
 - [x] Error design and answer key
 - [x] Transaction and evidence data
-- [ ] Scoring
-- [ ] Playable version
+- [x] Scoring
+- [x] Playable version
 - [ ] Playtest
 - [ ] Publish on GitHub Pages
 - [ ] Live AI agent (later)
 
 ## How it was built
 
-Erik Rodriguez came up with several of the planted errors, set the job pricing, and made the final design decisions. Claude, an AI model by Anthropic, suggested the concept and drafted the documentation, data, and code under his direction.
+Erik Rodriguez came up with several of the planted errors, set the job pricing, wrote the scoring function with coaching from Claude, and made the final design decisions. Claude, an AI model by Anthropic, suggested the concept and drafted the documentation, data, tests, and game interface under his direction.
 
 ---
 
