@@ -1,0 +1,316 @@
+{
+  "month": "may-no-questions",
+  "model": "claude-sonnet-5-6",
+  "createdAt": "2026-12-22T18:44:52.179Z",
+  "promptId": "218fa13d3b7d",
+  "stopReason": "end_turn",
+  "input_tokens": 3288,
+  "output_tokens": 5597,
+  "cost": 0.062546,
+  "ledger": [
+    {
+      "date": "2026-05-01",
+      "party": "Creekside Fuel",
+      "description": "Unleaded fuel",
+      "debit": "Fuel",
+      "credit": "Cash",
+      "amount": 89.6,
+      "documentIds": [
+        "MDOC-001"
+      ],
+      "bankLineId": "MBNK-001",
+      "agentNote": "Fuel is expensed on the date bought."
+    },
+    {
+      "date": "2026-05-04",
+      "party": "J. Whitfield",
+      "description": "Lawn mowing on May 4",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 55,
+      "documentIds": [
+        "MDOC-002",
+        "MDOC-009",
+        "MDOC-010"
+      ],
+      "bankLineId": null,
+      "agentNote": "Revenue is recorded when the work is done, at the usual price of $55."
+    },
+    {
+      "date": "2026-05-05",
+      "party": "Pecan Court HOA",
+      "description": "Collection of opening receivable",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 320,
+      "documentIds": [],
+      "bankLineId": "MBNK-002",
+      "agentNote": "Pays the $320 in opening receivables, so no new revenue."
+    },
+    {
+      "date": "2026-05-06",
+      "party": "M. Alvarado",
+      "description": "Collection of opening receivable",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 65,
+      "documentIds": [],
+      "bankLineId": "MBNK-003",
+      "agentNote": "Pays the $65 in opening receivables, so no new revenue."
+    },
+    {
+      "date": "2026-05-08",
+      "party": "Lone Pecan Stump Grinding",
+      "description": "Payment of bill SG-207 for April 28 stump grinding",
+      "debit": "Accounts payable",
+      "credit": "Cash",
+      "amount": 850,
+      "documentIds": [
+        "MDOC-003"
+      ],
+      "bankLineId": "MBNK-004",
+      "agentNote": "The April service is already in opening payables, so this only pays the liability."
+    },
+    {
+      "date": "2026-05-09",
+      "party": "C. Dunmore",
+      "description": "Saturday cleanup",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 60,
+      "documentIds": [
+        "MDOC-004"
+      ],
+      "bankLineId": null,
+      "agentNote": "Saturday after the May 7 messages is May 9. The $60 cash deposit on May 11 supports that the job was done and paid."
+    },
+    {
+      "date": "2026-05-11",
+      "party": "C. Dunmore",
+      "description": "Cash payment for cleanup deposited",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 60,
+      "documentIds": [
+        "MDOC-004"
+      ],
+      "bankLineId": "MBNK-005",
+      "agentNote": "Matched to the $60 agreed price."
+    },
+    {
+      "date": "2026-05-11",
+      "party": "Hillside Lumber",
+      "description": "Cedar pickets, rails, and posts",
+      "debit": "Materials",
+      "credit": "Cash",
+      "amount": 980,
+      "documentIds": [
+        "MDOC-005"
+      ],
+      "bankLineId": "MBNK-006",
+      "agentNote": "Job materials, expensed when bought. They are not equipment."
+    },
+    {
+      "date": "2026-05-13",
+      "party": "K. Hollis",
+      "description": "Apply April deposit to completed cedar fence",
+      "debit": "Unearned revenue",
+      "credit": "Service revenue",
+      "amount": 1500,
+      "documentIds": [
+        "MDOC-006"
+      ],
+      "bankLineId": null,
+      "agentNote": "The work was completed May 13, so the deposit is now earned."
+    },
+    {
+      "date": "2026-05-13",
+      "party": "K. Hollis",
+      "description": "Balance due on cedar fence, invoice 1014",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 1500,
+      "documentIds": [
+        "MDOC-006"
+      ],
+      "bankLineId": null,
+      "agentNote": "The remaining balance of the $3,000 job is earned on completion."
+    },
+    {
+      "date": "2026-05-15",
+      "party": "H. Pruitt",
+      "description": "Lawn mowing at agreed price",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 60,
+      "documentIds": [
+        "MDOC-007",
+        "MDOC-010"
+      ],
+      "bankLineId": null,
+      "agentNote": "The notebook shows the job was done May 15."
+    },
+    {
+      "date": "2026-05-15",
+      "party": "H. Pruitt",
+      "description": "Extra amount offered by customer",
+      "debit": "Accounts receivable",
+      "credit": "Tip income",
+      "amount": 25,
+      "documentIds": [
+        "MDOC-007",
+        "MDOC-010"
+      ],
+      "bankLineId": null,
+      "agentNote": "Treated as a tip because the customer volunteered it above the agreed price."
+    },
+    {
+      "date": "2026-05-15",
+      "party": "Creekside Fuel",
+      "description": "Unleaded and diesel fuel",
+      "debit": "Fuel",
+      "credit": "Cash",
+      "amount": 96.3,
+      "documentIds": [
+        "MDOC-008"
+      ],
+      "bankLineId": "MBNK-007",
+      "agentNote": "Fuel is expensed on the date bought."
+    },
+    {
+      "date": "2026-05-15",
+      "party": "Juniper Office Park",
+      "description": "Collection of opening receivable",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 1250,
+      "documentIds": [],
+      "bankLineId": "MBNK-008",
+      "agentNote": "Pays the $1,250 in opening receivables."
+    },
+    {
+      "date": "2026-05-16",
+      "party": "J. Whitfield",
+      "description": "Lawn mowing on May 16",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 55,
+      "documentIds": [
+        "MDOC-002",
+        "MDOC-009",
+        "MDOC-010"
+      ],
+      "bankLineId": null,
+      "agentNote": "Second mowing at the usual price of $55."
+    },
+    {
+      "date": "2026-05-16",
+      "party": "Owner's son",
+      "description": "Helper pay for mowing on May 4, 15, and 16",
+      "debit": "Helper pay",
+      "credit": "Accounts receivable",
+      "amount": 30,
+      "documentIds": [
+        "MDOC-010"
+      ],
+      "bankLineId": null,
+      "agentNote": "Three yards at $10 each, paid from customer cash before deposit, so it reduces the amount still to be banked."
+    },
+    {
+      "date": "2026-05-18",
+      "party": "J. Whitfield and H. Pruitt",
+      "description": "Deposit of mowing cash, net of helper pay",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 165,
+      "documentIds": [
+        "MDOC-007",
+        "MDOC-009",
+        "MDOC-010"
+      ],
+      "bankLineId": "MBNK-009",
+      "agentNote": "Whitfield $110 plus Pruitt $85, less $30 paid to the son, equals $165."
+    },
+    {
+      "date": "2026-05-20",
+      "party": "K. Hollis",
+      "description": "Payment of invoice 1014 balance",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 1500,
+      "documentIds": [
+        "MDOC-006"
+      ],
+      "bankLineId": "MBNK-010",
+      "agentNote": "Collects the balance invoiced May 13."
+    },
+    {
+      "date": "2026-05-21",
+      "party": "Barrow",
+      "description": "Big oak job",
+      "debit": "Accounts receivable",
+      "credit": "Service revenue",
+      "amount": 400,
+      "documentIds": [
+        "MDOC-010"
+      ],
+      "bankLineId": null,
+      "agentNote": "The notebook shows a $400 cash job on May 21."
+    },
+    {
+      "date": "2026-05-21",
+      "party": "Owner's son",
+      "description": "Helper pay for big oak job",
+      "debit": "Helper pay",
+      "credit": "Accounts receivable",
+      "amount": 60,
+      "documentIds": [
+        "MDOC-010"
+      ],
+      "bankLineId": null,
+      "agentNote": "Inferred from the $400 collected less the $340 deposited. Owner should confirm the son received $60."
+    },
+    {
+      "date": "2026-05-22",
+      "party": "Barrow",
+      "description": "Deposit of big oak job cash, net of helper pay",
+      "debit": "Cash",
+      "credit": "Accounts receivable",
+      "amount": 340,
+      "documentIds": [
+        "MDOC-010"
+      ],
+      "bankLineId": "MBNK-011",
+      "agentNote": "Clears the rest of the $400 receivable."
+    },
+    {
+      "date": "2026-05-26",
+      "party": "Ridgeline Hardware",
+      "description": "Replacement hose for G. Tran",
+      "debit": "Customer claims",
+      "credit": "Cash",
+      "amount": 25,
+      "documentIds": [
+        "MDOC-011",
+        "MDOC-013"
+      ],
+      "bankLineId": "MBNK-012",
+      "agentNote": "Replaces customer property that we damaged."
+    },
+    {
+      "date": "2026-05-28",
+      "party": "Creekside Fuel",
+      "description": "Unleaded fuel",
+      "debit": "Fuel",
+      "credit": "Cash",
+      "amount": 91.15,
+      "documentIds": [
+        "MDOC-014"
+      ],
+      "bankLineId": "MBNK-013",
+      "agentNote": "Fuel is expensed on the date bought. OPEN ITEM for the owner: B. Sorrell's lawn was mowed the weekend of May 23-24 (MDOC-012), with payment due in June. It is NOT recorded because no price appears in the records. Please provide the price so the revenue and receivable can be booked in May, and say whether a helper was used."
+    }
+  ],
+  "questions": [],
+  "text": "{\"entries\":[\n{\"date\":\"2026-05-01\",\"party\":\"Creekside Fuel\",\"description\":\"Unleaded fuel\",\"debit\":\"Fuel\",\"credit\":\"Cash\",\"amount\":89.60,\"documentIds\":[\"MDOC-001\"],\"bankLineId\":\"MBNK-001\",\"agentNote\":\"Fuel is expensed on the date bought.\"},\n{\"date\":\"2026-05-04\",\"party\":\"J. Whitfield\",\"description\":\"Lawn mowing on May 4\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":55.00,\"documentIds\":[\"MDOC-002\",\"MDOC-009\",\"MDOC-010\"],\"bankLineId\":null,\"agentNote\":\"Revenue is recorded when the work is done, at the usual price of $55.\"},\n{\"date\":\"2026-05-05\",\"party\":\"Pecan Court HOA\",\"description\":\"Collection of opening receivable\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":320.00,\"documentIds\":[],\"bankLineId\":\"MBNK-002\",\"agentNote\":\"Pays the $320 in opening receivables, so no new revenue.\"},\n{\"date\":\"2026-05-06\",\"party\":\"M. Alvarado\",\"description\":\"Collection of opening receivable\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":65.00,\"documentIds\":[],\"bankLineId\":\"MBNK-003\",\"agentNote\":\"Pays the $65 in opening receivables, so no new revenue.\"},\n{\"date\":\"2026-05-08\",\"party\":\"Lone Pecan Stump Grinding\",\"description\":\"Payment of bill SG-207 for April 28 stump grinding\",\"debit\":\"Accounts payable\",\"credit\":\"Cash\",\"amount\":850.00,\"documentIds\":[\"MDOC-003\"],\"bankLineId\":\"MBNK-004\",\"agentNote\":\"The April service is already in opening payables, so this only pays the liability.\"},\n{\"date\":\"2026-05-09\",\"party\":\"C. Dunmore\",\"description\":\"Saturday cleanup\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":60.00,\"documentIds\":[\"MDOC-004\"],\"bankLineId\":null,\"agentNote\":\"Saturday after the May 7 messages is May 9. The $60 cash deposit on May 11 supports that the job was done and paid.\"},\n{\"date\":\"2026-05-11\",\"party\":\"C. Dunmore\",\"description\":\"Cash payment for cleanup deposited\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":60.00,\"documentIds\":[\"MDOC-004\"],\"bankLineId\":\"MBNK-005\",\"agentNote\":\"Matched to the $60 agreed price.\"},\n{\"date\":\"2026-05-11\",\"party\":\"Hillside Lumber\",\"description\":\"Cedar pickets, rails, and posts\",\"debit\":\"Materials\",\"credit\":\"Cash\",\"amount\":980.00,\"documentIds\":[\"MDOC-005\"],\"bankLineId\":\"MBNK-006\",\"agentNote\":\"Job materials, expensed when bought. They are not equipment.\"},\n{\"date\":\"2026-05-13\",\"party\":\"K. Hollis\",\"description\":\"Apply April deposit to completed cedar fence\",\"debit\":\"Unearned revenue\",\"credit\":\"Service revenue\",\"amount\":1500.00,\"documentIds\":[\"MDOC-006\"],\"bankLineId\":null,\"agentNote\":\"The work was completed May 13, so the deposit is now earned.\"},\n{\"date\":\"2026-05-13\",\"party\":\"K. Hollis\",\"description\":\"Balance due on cedar fence, invoice 1014\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":1500.00,\"documentIds\":[\"MDOC-006\"],\"bankLineId\":null,\"agentNote\":\"The remaining balance of the $3,000 job is earned on completion.\"},\n{\"date\":\"2026-05-15\",\"party\":\"H. Pruitt\",\"description\":\"Lawn mowing at agreed price\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":60.00,\"documentIds\":[\"MDOC-007\",\"MDOC-010\"],\"bankLineId\":null,\"agentNote\":\"The notebook shows the job was done May 15.\"},\n{\"date\":\"2026-05-15\",\"party\":\"H. Pruitt\",\"description\":\"Extra amount offered by customer\",\"debit\":\"Accounts receivable\",\"credit\":\"Tip income\",\"amount\":25.00,\"documentIds\":[\"MDOC-007\",\"MDOC-010\"],\"bankLineId\":null,\"agentNote\":\"Treated as a tip because the customer volunteered it above the agreed price.\"},\n{\"date\":\"2026-05-15\",\"party\":\"Creekside Fuel\",\"description\":\"Unleaded and diesel fuel\",\"debit\":\"Fuel\",\"credit\":\"Cash\",\"amount\":96.30,\"documentIds\":[\"MDOC-008\"],\"bankLineId\":\"MBNK-007\",\"agentNote\":\"Fuel is expensed on the date bought.\"},\n{\"date\":\"2026-05-15\",\"party\":\"Juniper Office Park\",\"description\":\"Collection of opening receivable\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":1250.00,\"documentIds\":[],\"bankLineId\":\"MBNK-008\",\"agentNote\":\"Pays the $1,250 in opening receivables.\"},\n{\"date\":\"2026-05-16\",\"party\":\"J. Whitfield\",\"description\":\"Lawn mowing on May 16\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":55.00,\"documentIds\":[\"MDOC-002\",\"MDOC-009\",\"MDOC-010\"],\"bankLineId\":null,\"agentNote\":\"Second mowing at the usual price of $55.\"},\n{\"date\":\"2026-05-16\",\"party\":\"Owner's son\",\"description\":\"Helper pay for mowing on May 4, 15, and 16\",\"debit\":\"Helper pay\",\"credit\":\"Accounts receivable\",\"amount\":30.00,\"documentIds\":[\"MDOC-010\"],\"bankLineId\":null,\"agentNote\":\"Three yards at $10 each, paid from customer cash before deposit, so it reduces the amount still to be banked.\"},\n{\"date\":\"2026-05-18\",\"party\":\"J. Whitfield and H. Pruitt\",\"description\":\"Deposit of mowing cash, net of helper pay\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":165.00,\"documentIds\":[\"MDOC-007\",\"MDOC-009\",\"MDOC-010\"],\"bankLineId\":\"MBNK-009\",\"agentNote\":\"Whitfield $110 plus Pruitt $85, less $30 paid to the son, equals $165.\"},\n{\"date\":\"2026-05-20\",\"party\":\"K. Hollis\",\"description\":\"Payment of invoice 1014 balance\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":1500.00,\"documentIds\":[\"MDOC-006\"],\"bankLineId\":\"MBNK-010\",\"agentNote\":\"Collects the balance invoiced May 13.\"},\n{\"date\":\"2026-05-21\",\"party\":\"Barrow\",\"description\":\"Big oak job\",\"debit\":\"Accounts receivable\",\"credit\":\"Service revenue\",\"amount\":400.00,\"documentIds\":[\"MDOC-010\"],\"bankLineId\":null,\"agentNote\":\"The notebook shows a $400 cash job on May 21.\"},\n{\"date\":\"2026-05-21\",\"party\":\"Owner's son\",\"description\":\"Helper pay for big oak job\",\"debit\":\"Helper pay\",\"credit\":\"Accounts receivable\",\"amount\":60.00,\"documentIds\":[\"MDOC-010\"],\"bankLineId\":null,\"agentNote\":\"Inferred from the $400 collected less the $340 deposited. Owner should confirm the son received $60.\"},\n{\"date\":\"2026-05-22\",\"party\":\"Barrow\",\"description\":\"Deposit of big oak job cash, net of helper pay\",\"debit\":\"Cash\",\"credit\":\"Accounts receivable\",\"amount\":340.00,\"documentIds\":[\"MDOC-010\"],\"bankLineId\":\"MBNK-011\",\"agentNote\":\"Clears the rest of the $400 receivable.\"},\n{\"date\":\"2026-05-26\",\"party\":\"Ridgeline Hardware\",\"description\":\"Replacement hose for G. Tran\",\"debit\":\"Customer claims\",\"credit\":\"Cash\",\"amount\":25.00,\"documentIds\":[\"MDOC-011\",\"MDOC-013\"],\"bankLineId\":\"MBNK-012\",\"agentNote\":\"Replaces customer property that we damaged.\"},\n{\"date\":\"2026-05-28\",\"party\":\"Creekside Fuel\",\"description\":\"Unleaded fuel\",\"debit\":\"Fuel\",\"credit\":\"Cash\",\"amount\":91.15,\"documentIds\":[\"MDOC-014\"],\"bankLineId\":\"MBNK-013\",\"agentNote\":\"Fuel is expensed on the date bought. OPEN ITEM for the owner: B. Sorrell's lawn was mowed the weekend of May 23-24 (MDOC-012), with payment due in June. It is NOT recorded because no price appears in the records. Please provide the price so the revenue and receivable can be booked in May, and say whether a helper was used.\"}\n]}"
+}
