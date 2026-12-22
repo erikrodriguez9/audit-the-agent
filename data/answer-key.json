@@ -1,0 +1,82 @@
+{
+  "errors": [
+    {
+      "id": "E1",
+      "targetId": "JE-012",
+      "assertion": "Occurrence",
+      "alsoAccepted": [],
+      "level": "easy",
+      "misstatement": 480
+    },
+    {
+      "id": "E2",
+      "targetId": "JE-001",
+      "assertion": "Cutoff",
+      "alsoAccepted": [],
+      "level": "easy",
+      "misstatement": 186
+    },
+    {
+      "id": "E3",
+      "targetId": "JE-010",
+      "assertion": "Accuracy",
+      "alsoAccepted": [],
+      "level": "easy",
+      "misstatement": 760.5
+    },
+    {
+      "id": "E4",
+      "targetId": "JE-015",
+      "assertion": "Classification",
+      "alsoAccepted": [],
+      "level": "medium",
+      "misstatement": 2400
+    },
+    {
+      "id": "E5",
+      "targetId": "JE-033",
+      "assertion": "Cutoff",
+      "alsoAccepted": [
+        "Occurrence"
+      ],
+      "level": "medium",
+      "misstatement": 1500
+    },
+    {
+      "id": "E6",
+      "targetId": "JE-031",
+      "assertion": "Classification",
+      "alsoAccepted": [],
+      "level": "medium",
+      "misstatement": 340
+    },
+    {
+      "id": "E7",
+      "targetId": "DOC-041",
+      "assertion": "Completeness",
+      "alsoAccepted": [
+        "Cutoff"
+      ],
+      "level": "hard",
+      "misstatement": 850
+    },
+    {
+      "id": "E8",
+      "targetId": "JE-028",
+      "assertion": "Occurrence",
+      "alsoAccepted": [],
+      "level": "hard",
+      "misstatement": 125
+    }
+  ],
+  "decoys": [
+    {
+      "id": "D1",
+      "targetId": "JE-032"
+    },
+    {
+      "id": "D2",
+      "targetId": "JE-020"
+    }
+  ]
+}

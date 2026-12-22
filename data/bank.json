@@ -1,0 +1,146 @@
+[
+  {
+    "id": "BNK-001",
+    "date": "2026-04-02",
+    "description": "Card Creekside Fuel",
+    "amount": -186
+  },
+  {
+    "id": "BNK-002",
+    "date": "2026-04-06",
+    "description": "Card Creekside Fuel",
+    "amount": -94.2
+  },
+  {
+    "id": "BNK-003",
+    "date": "2026-04-06",
+    "description": "Deposit M. Alvarado",
+    "amount": 110
+  },
+  {
+    "id": "BNK-004",
+    "date": "2026-04-07",
+    "description": "Deposit J. Whitfield",
+    "amount": 55
+  },
+  {
+    "id": "BNK-005",
+    "date": "2026-04-08",
+    "description": "Card Eastside Transfer Station",
+    "amount": -84.5
+  },
+  {
+    "id": "BNK-006",
+    "date": "2026-04-08",
+    "description": "Card Ortega Tree Crew",
+    "amount": -250
+  },
+  {
+    "id": "BNK-007",
+    "date": "2026-04-09",
+    "description": "Card Ridgeline Hardware",
+    "amount": -63.75
+  },
+  {
+    "id": "BNK-008",
+    "date": "2026-04-10",
+    "description": "Card Cedar Fork Small Engine",
+    "amount": -2400
+  },
+  {
+    "id": "BNK-009",
+    "date": "2026-04-13",
+    "description": "Card Cedar Fork Small Engine",
+    "amount": -145
+  },
+  {
+    "id": "BNK-010",
+    "date": "2026-04-13",
+    "description": "Deposit S. Lindqvist",
+    "amount": 65
+  },
+  {
+    "id": "BNK-011",
+    "date": "2026-04-13",
+    "description": "Deposit T. Nguyen",
+    "amount": 650
+  },
+  {
+    "id": "BNK-012",
+    "date": "2026-04-14",
+    "description": "Check Hill Country Mulch",
+    "amount": -480
+  },
+  {
+    "id": "BNK-013",
+    "date": "2026-04-14",
+    "description": "Deposit D. Okafor",
+    "amount": 130
+  },
+  {
+    "id": "BNK-014",
+    "date": "2026-04-15",
+    "description": "Card Creekside Fuel",
+    "amount": -101.4
+  },
+  {
+    "id": "BNK-015",
+    "date": "2026-04-16",
+    "description": "Deposit R. Castellano",
+    "amount": 575
+  },
+  {
+    "id": "BNK-016",
+    "date": "2026-04-18",
+    "description": "Card Ridgeline Hardware",
+    "amount": -340
+  },
+  {
+    "id": "BNK-017",
+    "date": "2026-04-20",
+    "description": "Deposit K. Hollis",
+    "amount": 1500
+  },
+  {
+    "id": "BNK-018",
+    "date": "2026-04-20",
+    "description": "Refund Blackland Sod Farm",
+    "amount": 220
+  },
+  {
+    "id": "BNK-019",
+    "date": "2026-04-21",
+    "description": "Card Eastside Transfer Station",
+    "amount": -72
+  },
+  {
+    "id": "BNK-020",
+    "date": "2026-04-21",
+    "description": "Deposit P. Brandt",
+    "amount": 780
+  },
+  {
+    "id": "BNK-021",
+    "date": "2026-04-22",
+    "description": "Check Blackland Sod Farm",
+    "amount": -610
+  },
+  {
+    "id": "BNK-022",
+    "date": "2026-04-23",
+    "description": "Card Creekside Fuel",
+    "amount": -97.85
+  },
+  {
+    "id": "BNK-023",
+    "date": "2026-04-24",
+    "description": "Deposit J. Whitfield",
+    "amount": 100
+  },
+  {
+    "id": "BNK-024",
+    "date": "2026-04-29",
+    "description": "Deposit L. Reyes",
+    "amount": 520
+  }
+]

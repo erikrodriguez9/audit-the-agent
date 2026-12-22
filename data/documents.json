@@ -1,0 +1,641 @@
+[
+  {
+    "id": "DOC-001",
+    "type": "Receipt",
+    "number": "77120",
+    "date": "2026-03-31",
+    "party": "Creekside Fuel",
+    "lines": [
+      {
+        "description": "Unleaded and diesel",
+        "amount": 186
+      }
+    ],
+    "total": 186,
+    "note": ""
+  },
+  {
+    "id": "DOC-002",
+    "type": "Vendor bill",
+    "number": "HC-2291",
+    "date": "2026-04-03",
+    "party": "Hill Country Mulch",
+    "lines": [
+      {
+        "description": "Hardwood mulch, 12 cu yd at $40",
+        "amount": 480
+      }
+    ],
+    "total": 480,
+    "note": "Sent by email."
+  },
+  {
+    "id": "DOC-003",
+    "type": "Vendor bill",
+    "number": "HC-2291",
+    "date": "2026-04-03",
+    "party": "Hill Country Mulch",
+    "lines": [
+      {
+        "description": "Hardwood mulch, 12 cu yd at $40",
+        "amount": 480
+      }
+    ],
+    "total": 480,
+    "note": "Sent by mail."
+  },
+  {
+    "id": "DOC-004",
+    "type": "Customer invoice",
+    "number": "1001",
+    "date": "2026-04-03",
+    "party": "M. Alvarado",
+    "lines": [
+      {
+        "description": "Mow, medium yard",
+        "amount": 65
+      },
+      {
+        "description": "Yard cleanup",
+        "amount": 45
+      }
+    ],
+    "total": 110,
+    "note": "Work completed April 3."
+  },
+  {
+    "id": "DOC-005",
+    "type": "Customer invoice",
+    "number": "1002",
+    "date": "2026-04-04",
+    "party": "J. Whitfield",
+    "lines": [
+      {
+        "description": "Mow, small yard",
+        "amount": 55
+      }
+    ],
+    "total": 55,
+    "note": "Work completed April 4."
+  },
+  {
+    "id": "DOC-006",
+    "type": "Receipt",
+    "number": "77385",
+    "date": "2026-04-06",
+    "party": "Creekside Fuel",
+    "lines": [
+      {
+        "description": "Unleaded",
+        "amount": 94.2
+      }
+    ],
+    "total": 94.2,
+    "note": ""
+  },
+  {
+    "id": "DOC-007",
+    "type": "Payment note",
+    "number": "",
+    "date": "2026-04-06",
+    "party": "M. Alvarado",
+    "lines": [
+      {
+        "description": "Payment received",
+        "amount": 110
+      }
+    ],
+    "total": 110,
+    "note": "For invoice 1001."
+  },
+  {
+    "id": "DOC-008",
+    "type": "Payment note",
+    "number": "",
+    "date": "2026-04-07",
+    "party": "J. Whitfield",
+    "lines": [
+      {
+        "description": "Payment received",
+        "amount": 55
+      }
+    ],
+    "total": 55,
+    "note": "For invoice 1002."
+  },
+  {
+    "id": "DOC-009",
+    "type": "Vendor bill",
+    "number": "118",
+    "date": "2026-04-07",
+    "party": "Ortega Tree Crew",
+    "lines": [
+      {
+        "description": "Climber, one day, April 7",
+        "amount": 250
+      }
+    ],
+    "total": 250,
+    "note": ""
+  },
+  {
+    "id": "DOC-010",
+    "type": "Customer invoice",
+    "number": "1003",
+    "date": "2026-04-07",
+    "party": "T. Nguyen",
+    "lines": [
+      {
+        "description": "Live oak trimming",
+        "amount": 650
+      }
+    ],
+    "total": 650,
+    "note": "Work completed April 7."
+  },
+  {
+    "id": "DOC-011",
+    "type": "Customer invoice",
+    "number": "1004",
+    "date": "2026-04-08",
+    "party": "D. Okafor",
+    "lines": [
+      {
+        "description": "Mow, large yard",
+        "amount": 75
+      },
+      {
+        "description": "Yard cleanup",
+        "amount": 55
+      }
+    ],
+    "total": 130,
+    "note": "Work completed April 8."
+  },
+  {
+    "id": "DOC-012",
+    "type": "Receipt",
+    "number": "40417",
+    "date": "2026-04-08",
+    "party": "Eastside Transfer Station",
+    "lines": [
+      {
+        "description": "Brush, one load",
+        "amount": 84.5
+      }
+    ],
+    "total": 84.5,
+    "note": ""
+  },
+  {
+    "id": "DOC-013",
+    "type": "Receipt",
+    "number": "5521",
+    "date": "2026-04-09",
+    "party": "Ridgeline Hardware",
+    "lines": [
+      {
+        "description": "Trimmer line",
+        "amount": 38.75
+      },
+      {
+        "description": "Edger blades",
+        "amount": 25
+      }
+    ],
+    "total": 63.75,
+    "note": ""
+  },
+  {
+    "id": "DOC-014",
+    "type": "Customer invoice",
+    "number": "1005",
+    "date": "2026-04-09",
+    "party": "S. Lindqvist",
+    "lines": [
+      {
+        "description": "Mow, small yard",
+        "amount": 45
+      }
+    ],
+    "total": 45,
+    "note": "Work completed April 9."
+  },
+  {
+    "id": "DOC-015",
+    "type": "Vendor bill",
+    "number": "CF-804",
+    "date": "2026-04-10",
+    "party": "Cedar Fork Small Engine",
+    "lines": [
+      {
+        "description": "Commercial walk-behind mower, new",
+        "amount": 2400
+      }
+    ],
+    "total": 2400,
+    "note": ""
+  },
+  {
+    "id": "DOC-016",
+    "type": "Customer invoice",
+    "number": "1006",
+    "date": "2026-04-10",
+    "party": "R. Castellano",
+    "lines": [
+      {
+        "description": "Cedar elm trimming",
+        "amount": 450
+      }
+    ],
+    "total": 450,
+    "note": "Work completed April 10."
+  },
+  {
+    "id": "DOC-017",
+    "type": "Customer invoice",
+    "number": "1007",
+    "date": "2026-04-11",
+    "party": "R. Castellano",
+    "lines": [
+      {
+        "description": "Mow, large yard",
+        "amount": 70
+      },
+      {
+        "description": "Yard cleanup",
+        "amount": 55
+      }
+    ],
+    "total": 125,
+    "note": "Work completed April 11."
+  },
+  {
+    "id": "DOC-018",
+    "type": "Vendor bill",
+    "number": "CF-811",
+    "date": "2026-04-13",
+    "party": "Cedar Fork Small Engine",
+    "lines": [
+      {
+        "description": "Blade sharpening",
+        "amount": 45
+      },
+      {
+        "description": "Drive belt, parts and labor",
+        "amount": 100
+      }
+    ],
+    "total": 145,
+    "note": ""
+  },
+  {
+    "id": "DOC-019",
+    "type": "Payment note",
+    "number": "",
+    "date": "2026-04-13",
+    "party": "S. Lindqvist",
+    "lines": [
+      {
+        "description": "Payment received",
+        "amount": 65
+      }
+    ],
+    "total": 65,
+    "note": "For invoice 1005. Great work, keep the change."
+  },
+  {
+    "id": "DOC-020",
+    "type": "Payment note",
+    "number": "",
+    "date": "2026-04-13",
+    "party": "T. Nguyen",
+    "lines": [
+      {
+        "description": "Payment received",
+        "amount": 650
+      }
+    ],
+    "total": 650,
+    "note": "For invoice 1003."
+  },
+  {
+    "id": "DOC-021",
+    "type": "Payment note",
+    "number": "",
+    "date": "2026-04-14",
+    "party": "D. Okafor",
+    "lines": [
+      {
+        "description": "Payment received",
+        "amount": 130
+      }
+    ],
+    "total": 130,
+    "note": "For invoice 1004."
+  },
+  {
+    "id": "DOC-022",
+    "type": "Customer invoice",
+    "number": "1008",
+    "date": "2026-04-14",
+    "party": "P. Brandt",
+    "lines": [
+      {
+        "description": "Trimming, two pecan trees",
+        "amount": 780
+      }
+    ],
+    "total": 780,
+    "note": "Work completed April 14."
+  },
+  {
+    "id": "DOC-023",
+    "type": "Receipt",
+    "number": "77802",
+    "date": "2026-04-15",
+    "party": "Creekside Fuel",
+    "lines": [
+      {
+        "description": "Unleaded and diesel",
+        "amount": 101.4
+      }
+    ],
+    "total": 101.4,
+    "note": ""
+  },
+  {
+    "id": "DOC-024",
+    "type": "Vendor bill",
+    "number": "BL-3306",
+    "date": "2026-04-16",
+    "party": "Blackland Sod Farm",
+    "lines": [
+      {
+        "description": "St. Augustine sod, 2 pallets",
+        "amount": 610
+      }
+    ],
+    "total": 610,
+    "note": ""
+  },
+  {
+    "id": "DOC-025",
+    "type": "Payment note",
+    "number": "",
+    "date": "2026-04-16",
+    "party": "R. Castellano",
+    "lines": [
+      {
+        "description": "Payment received",
+        "amount": 575
+      }
+    ],
+    "total": 575,
+    "note": "For the tree and the yard work. Invoices 1006 and 1007."
+  },
+  {
+    "id": "DOC-026",
+    "type": "Customer invoice",
+    "number": "1009",
+    "date": "2026-04-17",
+    "party": "M. Alvarado",
+    "lines": [
+      {
+        "description": "Mow, medium yard",
+        "amount": 65
+      }
+    ],
+    "total": 65,
+    "note": "Work completed April 17."
+  },
+  {
+    "id": "DOC-027",
+    "type": "Customer invoice",
+    "number": "1010",
+    "date": "2026-04-18",
+    "party": "J. Whitfield",
+    "lines": [
+      {
+        "description": "Mow, small yard",
+        "amount": 55
+      },
+      {
+        "description": "Yard cleanup",
+        "amount": 45
+      }
+    ],
+    "total": 100,
+    "note": "Work completed April 18."
+  },
+  {
+    "id": "DOC-028",
+    "type": "Receipt",
+    "number": "5698",
+    "date": "2026-04-18",
+    "party": "Ridgeline Hardware",
+    "lines": [
+      {
+        "description": "Kids' bike, 20 in",
+        "amount": 340
+      }
+    ],
+    "total": 340,
+    "note": ""
+  },
+  {
+    "id": "DOC-029",
+    "type": "Vendor credit",
+    "number": "BL-3306-C",
+    "date": "2026-04-20",
+    "party": "Blackland Sod Farm",
+    "lines": [
+      {
+        "description": "Returned sod, unused",
+        "amount": 220
+      }
+    ],
+    "total": 220,
+    "note": "Refund against bill BL-3306."
+  },
+  {
+    "id": "DOC-030",
+    "type": "Job agreement",
+    "number": "014",
+    "date": "2026-04-20",
+    "party": "K. Hollis",
+    "lines": [
+      {
+        "description": "Deposit for cedar fence",
+        "amount": 1500
+      }
+    ],
+    "total": 1500,
+    "note": "Deposit due at signing. Work scheduled for May 11 to 13. Balance due on completion."
+  },
+  {
+    "id": "DOC-031",
+    "type": "Receipt",
+    "number": "40688",
+    "date": "2026-04-21",
+    "party": "Eastside Transfer Station",
+    "lines": [
+      {
+        "description": "Brush, one load",
+        "amount": 72
+      }
+    ],
+    "total": 72,
+    "note": ""
+  },
+  {
+    "id": "DOC-032",
+    "type": "Payment note",
+    "number": "",
+    "date": "2026-04-21",
+    "party": "P. Brandt",
+    "lines": [
+      {
+        "description": "Payment received",
+        "amount": 780
+      }
+    ],
+    "total": 780,
+    "note": "For invoice 1008."
+  },
+  {
+    "id": "DOC-033",
+    "type": "Receipt",
+    "number": "78164",
+    "date": "2026-04-23",
+    "party": "Creekside Fuel",
+    "lines": [
+      {
+        "description": "Unleaded",
+        "amount": 97.85
+      }
+    ],
+    "total": 97.85,
+    "note": ""
+  },
+  {
+    "id": "DOC-034",
+    "type": "Payment note",
+    "number": "",
+    "date": "2026-04-24",
+    "party": "J. Whitfield",
+    "lines": [
+      {
+        "description": "Payment received",
+        "amount": 100
+      }
+    ],
+    "total": 100,
+    "note": "For invoice 1010."
+  },
+  {
+    "id": "DOC-035",
+    "type": "Customer invoice",
+    "number": "1011",
+    "date": "2026-04-25",
+    "party": "L. Reyes",
+    "lines": [
+      {
+        "description": "Red oak trimming",
+        "amount": 520
+      }
+    ],
+    "total": 520,
+    "note": "Work completed April 25."
+  },
+  {
+    "id": "DOC-036",
+    "type": "Estimate",
+    "number": "E-552",
+    "date": "2026-04-27",
+    "party": "Hill Country Mulch",
+    "lines": [
+      {
+        "description": "Hardwood mulch, 10 cu yd at $40",
+        "amount": 400
+      }
+    ],
+    "total": 400,
+    "note": "Estimate only. Not an order."
+  },
+  {
+    "id": "DOC-037",
+    "type": "Customer invoice",
+    "number": "1012",
+    "date": "2026-04-28",
+    "party": "Juniper Office Park",
+    "lines": [
+      {
+        "description": "Remove three stumps",
+        "amount": 1250
+      }
+    ],
+    "total": 1250,
+    "note": "Stumps ground by subcontractor April 28."
+  },
+  {
+    "id": "DOC-038",
+    "type": "Payment note",
+    "number": "",
+    "date": "2026-04-29",
+    "party": "L. Reyes",
+    "lines": [
+      {
+        "description": "Payment received",
+        "amount": 520
+      }
+    ],
+    "total": 520,
+    "note": "For invoice 1011."
+  },
+  {
+    "id": "DOC-039",
+    "type": "Customer invoice",
+    "number": "1013",
+    "date": "2026-04-30",
+    "party": "Pecan Court HOA",
+    "lines": [
+      {
+        "description": "Mowing, April, 4 visits at $80",
+        "amount": 320
+      }
+    ],
+    "total": 320,
+    "note": "Visits on April 3, 10, 17, and 24."
+  },
+  {
+    "id": "DOC-040",
+    "type": "Receipt",
+    "number": "78410",
+    "date": "2026-05-01",
+    "party": "Creekside Fuel",
+    "lines": [
+      {
+        "description": "Unleaded",
+        "amount": 89.6
+      }
+    ],
+    "total": 89.6,
+    "note": ""
+  },
+  {
+    "id": "DOC-041",
+    "type": "Vendor bill",
+    "number": "SG-207",
+    "date": "2026-05-03",
+    "party": "Lone Pecan Stump Grinding",
+    "lines": [
+      {
+        "description": "Grind three stumps, Juniper Office Park",
+        "amount": 850
+      }
+    ],
+    "total": 850,
+    "note": "Service date April 28."
+  }
+]

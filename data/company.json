@@ -1,0 +1,22 @@
+{
+  "name": "Grackle & Sons Landscaping",
+  "location": "Austin, Texas",
+  "period": {
+    "start": "2026-04-01",
+    "end": "2026-04-30"
+  },
+  "checks": 15,
+  "policies": [
+    "The books use accrual accounting.",
+    "Equipment costing $1,000 or more is recorded as an asset, not an expense.",
+    "Customer deposits are recorded as unearned revenue until the work is done.",
+    "Personal purchases are recorded as owner's draws."
+  ],
+  "assertions": [
+    "Occurrence",
+    "Completeness",
+    "Accuracy",
+    "Cutoff",
+    "Classification"
+  ]
+}

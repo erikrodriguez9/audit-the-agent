@@ -1,0 +1,599 @@
+[
+  {
+    "id": "JE-001",
+    "date": "2026-04-02",
+    "party": "Creekside Fuel",
+    "description": "Fuel, trucks and mowers",
+    "debit": "Fuel",
+    "credit": "Cash",
+    "amount": 186,
+    "agentNote": "Cleared the bank April 2.",
+    "documentIds": [
+      "DOC-001"
+    ],
+    "bankLineId": "BNK-001"
+  },
+  {
+    "id": "JE-002",
+    "date": "2026-04-03",
+    "party": "Hill Country Mulch",
+    "description": "Hardwood mulch",
+    "debit": "Materials",
+    "credit": "Accounts payable",
+    "amount": 480,
+    "agentNote": "Bill received by email.",
+    "documentIds": [
+      "DOC-002"
+    ],
+    "bankLineId": null
+  },
+  {
+    "id": "JE-003",
+    "date": "2026-04-03",
+    "party": "M. Alvarado",
+    "description": "Mow, medium yard; Yard cleanup",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 110,
+    "agentNote": "Job completed; invoice 1001 issued.",
+    "documentIds": [
+      "DOC-004"
+    ],
+    "bankLineId": null
+  },
+  {
+    "id": "JE-004",
+    "date": "2026-04-04",
+    "party": "J. Whitfield",
+    "description": "Mow, small yard",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 55,
+    "agentNote": "Job completed; invoice 1002 issued.",
+    "documentIds": [
+      "DOC-005"
+    ],
+    "bankLineId": null
+  },
+  {
+    "id": "JE-005",
+    "date": "2026-04-06",
+    "party": "Creekside Fuel",
+    "description": "Fuel, trucks and mowers",
+    "debit": "Fuel",
+    "credit": "Cash",
+    "amount": 94.2,
+    "agentNote": "Regular fuel purchase.",
+    "documentIds": [
+      "DOC-006"
+    ],
+    "bankLineId": "BNK-002"
+  },
+  {
+    "id": "JE-006",
+    "date": "2026-04-06",
+    "party": "M. Alvarado",
+    "description": "Payment on invoice 1001",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 110,
+    "agentNote": "Amount matches invoice 1001.",
+    "documentIds": [
+      "DOC-007",
+      "DOC-004"
+    ],
+    "bankLineId": "BNK-003"
+  },
+  {
+    "id": "JE-007",
+    "date": "2026-04-07",
+    "party": "J. Whitfield",
+    "description": "Payment on invoice 1002",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 55,
+    "agentNote": "Amount matches invoice 1002.",
+    "documentIds": [
+      "DOC-008",
+      "DOC-005"
+    ],
+    "bankLineId": "BNK-004"
+  },
+  {
+    "id": "JE-008",
+    "date": "2026-04-07",
+    "party": "T. Nguyen",
+    "description": "Live oak trimming",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 650,
+    "agentNote": "Job completed; invoice 1003 issued.",
+    "documentIds": [
+      "DOC-010"
+    ],
+    "bankLineId": null
+  },
+  {
+    "id": "JE-009",
+    "date": "2026-04-08",
+    "party": "D. Okafor",
+    "description": "Mow, large yard; Yard cleanup",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 130,
+    "agentNote": "Job completed; invoice 1004 issued.",
+    "documentIds": [
+      "DOC-011"
+    ],
+    "bankLineId": null
+  },
+  {
+    "id": "JE-010",
+    "date": "2026-04-08",
+    "party": "Eastside Transfer Station",
+    "description": "Brush disposal",
+    "debit": "Dump fees",
+    "credit": "Cash",
+    "amount": 845,
+    "agentNote": "Amount read from scanned receipt.",
+    "documentIds": [
+      "DOC-012"
+    ],
+    "bankLineId": "BNK-005"
+  },
+  {
+    "id": "JE-011",
+    "date": "2026-04-08",
+    "party": "Ortega Tree Crew",
+    "description": "Climber for oak trimming",
+    "debit": "Subcontractors",
+    "credit": "Cash",
+    "amount": 250,
+    "agentNote": "Subcontractor for the Nguyen job.",
+    "documentIds": [
+      "DOC-009"
+    ],
+    "bankLineId": "BNK-006"
+  },
+  {
+    "id": "JE-012",
+    "date": "2026-04-09",
+    "party": "Hill Country Mulch",
+    "description": "Hardwood mulch",
+    "debit": "Materials",
+    "credit": "Accounts payable",
+    "amount": 480,
+    "agentNote": "Two bills received from vendor, one by email and one by mail.",
+    "documentIds": [
+      "DOC-003"
+    ],
+    "bankLineId": null
+  },
+  {
+    "id": "JE-013",
+    "date": "2026-04-09",
+    "party": "Ridgeline Hardware",
+    "description": "Trimmer line and blades",
+    "debit": "Supplies",
+    "credit": "Cash",
+    "amount": 63.75,
+    "agentNote": "Vendor sells tools and supplies.",
+    "documentIds": [
+      "DOC-013"
+    ],
+    "bankLineId": "BNK-007"
+  },
+  {
+    "id": "JE-014",
+    "date": "2026-04-09",
+    "party": "S. Lindqvist",
+    "description": "Mow, small yard",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 45,
+    "agentNote": "Job completed; invoice 1005 issued.",
+    "documentIds": [
+      "DOC-014"
+    ],
+    "bankLineId": null
+  },
+  {
+    "id": "JE-015",
+    "date": "2026-04-10",
+    "party": "Cedar Fork Small Engine",
+    "description": "Mower",
+    "debit": "Repairs",
+    "credit": "Cash",
+    "amount": 2400,
+    "agentNote": "Vendor is a repair shop, so coded to Repairs.",
+    "documentIds": [
+      "DOC-015"
+    ],
+    "bankLineId": "BNK-008"
+  },
+  {
+    "id": "JE-016",
+    "date": "2026-04-10",
+    "party": "R. Castellano",
+    "description": "Cedar elm trimming",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 450,
+    "agentNote": "Job completed; invoice 1006 issued.",
+    "documentIds": [
+      "DOC-016"
+    ],
+    "bankLineId": null
+  },
+  {
+    "id": "JE-017",
+    "date": "2026-04-11",
+    "party": "R. Castellano",
+    "description": "Mow, large yard; Yard cleanup",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 125,
+    "agentNote": "Job completed; invoice 1007 issued.",
+    "documentIds": [
+      "DOC-017"
+    ],
+    "bankLineId": null
+  },
+  {
+    "id": "JE-018",
+    "date": "2026-04-13",
+    "party": "Cedar Fork Small Engine",
+    "description": "Mower service",
+    "debit": "Repairs",
+    "credit": "Cash",
+    "amount": 145,
+    "agentNote": "Vendor is a repair shop, so coded to Repairs.",
+    "documentIds": [
+      "DOC-018"
+    ],
+    "bankLineId": "BNK-009"
+  },
+  {
+    "id": "JE-019",
+    "date": "2026-04-13",
+    "party": "S. Lindqvist",
+    "description": "Payment on invoice 1005",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 45,
+    "agentNote": "Amount matches invoice 1005.",
+    "documentIds": [
+      "DOC-019",
+      "DOC-014"
+    ],
+    "bankLineId": "BNK-010"
+  },
+  {
+    "id": "JE-020",
+    "date": "2026-04-13",
+    "party": "S. Lindqvist",
+    "description": "Tip received",
+    "debit": "Cash",
+    "credit": "Tip income",
+    "amount": 20,
+    "agentNote": "Customer overpaid; excess recorded as tip income.",
+    "documentIds": [
+      "DOC-019"
+    ],
+    "bankLineId": "BNK-010"
+  },
+  {
+    "id": "JE-021",
+    "date": "2026-04-13",
+    "party": "T. Nguyen",
+    "description": "Payment on invoice 1003",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 650,
+    "agentNote": "Amount matches invoice 1003.",
+    "documentIds": [
+      "DOC-020",
+      "DOC-010"
+    ],
+    "bankLineId": "BNK-011"
+  },
+  {
+    "id": "JE-022",
+    "date": "2026-04-14",
+    "party": "D. Okafor",
+    "description": "Payment on invoice 1004",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 130,
+    "agentNote": "Amount matches invoice 1004.",
+    "documentIds": [
+      "DOC-021",
+      "DOC-011"
+    ],
+    "bankLineId": "BNK-013"
+  },
+  {
+    "id": "JE-023",
+    "date": "2026-04-14",
+    "party": "Hill Country Mulch",
+    "description": "Payment on bill HC-2291",
+    "debit": "Accounts payable",
+    "credit": "Cash",
+    "amount": 480,
+    "agentNote": "Bank payment matches bill HC-2291.",
+    "documentIds": [
+      "DOC-002"
+    ],
+    "bankLineId": "BNK-012"
+  },
+  {
+    "id": "JE-024",
+    "date": "2026-04-14",
+    "party": "P. Brandt",
+    "description": "Trimming, two pecan trees",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 780,
+    "agentNote": "Job completed; invoice 1008 issued.",
+    "documentIds": [
+      "DOC-022"
+    ],
+    "bankLineId": null
+  },
+  {
+    "id": "JE-025",
+    "date": "2026-04-15",
+    "party": "Creekside Fuel",
+    "description": "Fuel, trucks and mowers",
+    "debit": "Fuel",
+    "credit": "Cash",
+    "amount": 101.4,
+    "agentNote": "Regular fuel purchase.",
+    "documentIds": [
+      "DOC-023"
+    ],
+    "bankLineId": "BNK-014"
+  },
+  {
+    "id": "JE-026",
+    "date": "2026-04-16",
+    "party": "Blackland Sod Farm",
+    "description": "St. Augustine sod",
+    "debit": "Materials",
+    "credit": "Accounts payable",
+    "amount": 610,
+    "agentNote": "Bill for sod delivery.",
+    "documentIds": [
+      "DOC-024"
+    ],
+    "bankLineId": null
+  },
+  {
+    "id": "JE-027",
+    "date": "2026-04-16",
+    "party": "R. Castellano",
+    "description": "Payment on invoice 1006",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 450,
+    "agentNote": "Amount matches invoice 1006.",
+    "documentIds": [
+      "DOC-025",
+      "DOC-016"
+    ],
+    "bankLineId": "BNK-015"
+  },
+  {
+    "id": "JE-028",
+    "date": "2026-04-16",
+    "party": "R. Castellano",
+    "description": "Tip received",
+    "debit": "Cash",
+    "credit": "Tip income",
+    "amount": 125,
+    "agentNote": "Customer overpaid; excess recorded as tip income.",
+    "documentIds": [
+      "DOC-025"
+    ],
+    "bankLineId": "BNK-015"
+  },
+  {
+    "id": "JE-029",
+    "date": "2026-04-17",
+    "party": "M. Alvarado",
+    "description": "Mow, medium yard",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 65,
+    "agentNote": "Job completed; invoice 1009 issued.",
+    "documentIds": [
+      "DOC-026"
+    ],
+    "bankLineId": null
+  },
+  {
+    "id": "JE-030",
+    "date": "2026-04-18",
+    "party": "J. Whitfield",
+    "description": "Mow, small yard; Yard cleanup",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 100,
+    "agentNote": "Job completed; invoice 1010 issued.",
+    "documentIds": [
+      "DOC-027"
+    ],
+    "bankLineId": null
+  },
+  {
+    "id": "JE-031",
+    "date": "2026-04-18",
+    "party": "Ridgeline Hardware",
+    "description": "Shop supplies",
+    "debit": "Supplies",
+    "credit": "Cash",
+    "amount": 340,
+    "agentNote": "Vendor sells tools and supplies.",
+    "documentIds": [
+      "DOC-028"
+    ],
+    "bankLineId": "BNK-016"
+  },
+  {
+    "id": "JE-032",
+    "date": "2026-04-20",
+    "party": "Blackland Sod Farm",
+    "description": "Refund for returned sod",
+    "debit": "Cash",
+    "credit": "Materials",
+    "amount": 220,
+    "agentNote": "Refund reduces cost of materials.",
+    "documentIds": [
+      "DOC-029"
+    ],
+    "bankLineId": "BNK-018"
+  },
+  {
+    "id": "JE-033",
+    "date": "2026-04-20",
+    "party": "K. Hollis",
+    "description": "Cedar fence",
+    "debit": "Cash",
+    "credit": "Service revenue",
+    "amount": 1500,
+    "agentNote": "Customer payment received in April.",
+    "documentIds": [
+      "DOC-030"
+    ],
+    "bankLineId": "BNK-017"
+  },
+  {
+    "id": "JE-034",
+    "date": "2026-04-21",
+    "party": "Eastside Transfer Station",
+    "description": "Brush disposal",
+    "debit": "Dump fees",
+    "credit": "Cash",
+    "amount": 72,
+    "agentNote": "Amount read from scanned receipt.",
+    "documentIds": [
+      "DOC-031"
+    ],
+    "bankLineId": "BNK-019"
+  },
+  {
+    "id": "JE-035",
+    "date": "2026-04-21",
+    "party": "P. Brandt",
+    "description": "Payment on invoice 1008",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 780,
+    "agentNote": "Amount matches invoice 1008.",
+    "documentIds": [
+      "DOC-032",
+      "DOC-022"
+    ],
+    "bankLineId": "BNK-020"
+  },
+  {
+    "id": "JE-036",
+    "date": "2026-04-22",
+    "party": "Blackland Sod Farm",
+    "description": "Payment on bill BL-3306",
+    "debit": "Accounts payable",
+    "credit": "Cash",
+    "amount": 610,
+    "agentNote": "Bank payment matches bill BL-3306.",
+    "documentIds": [
+      "DOC-024"
+    ],
+    "bankLineId": "BNK-021"
+  },
+  {
+    "id": "JE-037",
+    "date": "2026-04-23",
+    "party": "Creekside Fuel",
+    "description": "Fuel, trucks and mowers",
+    "debit": "Fuel",
+    "credit": "Cash",
+    "amount": 97.85,
+    "agentNote": "Regular fuel purchase.",
+    "documentIds": [
+      "DOC-033"
+    ],
+    "bankLineId": "BNK-022"
+  },
+  {
+    "id": "JE-038",
+    "date": "2026-04-24",
+    "party": "J. Whitfield",
+    "description": "Payment on invoice 1010",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 100,
+    "agentNote": "Amount matches invoice 1010.",
+    "documentIds": [
+      "DOC-034",
+      "DOC-027"
+    ],
+    "bankLineId": "BNK-023"
+  },
+  {
+    "id": "JE-039",
+    "date": "2026-04-25",
+    "party": "L. Reyes",
+    "description": "Red oak trimming",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 520,
+    "agentNote": "Job completed; invoice 1011 issued.",
+    "documentIds": [
+      "DOC-035"
+    ],
+    "bankLineId": null
+  },
+  {
+    "id": "JE-040",
+    "date": "2026-04-28",
+    "party": "Juniper Office Park",
+    "description": "Remove three stumps",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 1250,
+    "agentNote": "Job completed; invoice 1012 issued.",
+    "documentIds": [
+      "DOC-037"
+    ],
+    "bankLineId": null
+  },
+  {
+    "id": "JE-041",
+    "date": "2026-04-29",
+    "party": "L. Reyes",
+    "description": "Payment on invoice 1011",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 520,
+    "agentNote": "Amount matches invoice 1011.",
+    "documentIds": [
+      "DOC-038",
+      "DOC-035"
+    ],
+    "bankLineId": "BNK-024"
+  },
+  {
+    "id": "JE-042",
+    "date": "2026-04-30",
+    "party": "Pecan Court HOA",
+    "description": "Mowing, April, 4 visits at $80",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 320,
+    "agentNote": "Job completed; invoice 1013 issued.",
+    "documentIds": [
+      "DOC-039"
+    ],
+    "bankLineId": null
+  }
+]
