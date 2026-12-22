@@ -1,0 +1,105 @@
+{
+  "openingBalances": [
+    {
+      "account": "Cash",
+      "amount": 8180.3
+    },
+    {
+      "account": "Accounts receivable",
+      "amount": 1635,
+      "detail": "M. Alvarado 65, Juniper Office Park 1250, Pecan Court HOA 320"
+    },
+    {
+      "account": "Accounts payable",
+      "amount": 850,
+      "detail": "Lone Pecan Stump Grinding"
+    },
+    {
+      "account": "Unearned revenue",
+      "amount": 1500,
+      "detail": "K. Hollis"
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Cash",
+      "type": "Asset",
+      "use": "Bank account, including card purchases"
+    },
+    {
+      "name": "Accounts receivable",
+      "type": "Asset",
+      "use": "Customer invoices not yet paid"
+    },
+    {
+      "name": "Equipment",
+      "type": "Asset",
+      "use": "Equipment costing $1,000 or more"
+    },
+    {
+      "name": "Accounts payable",
+      "type": "Liability",
+      "use": "Bills not yet paid"
+    },
+    {
+      "name": "Unearned revenue",
+      "type": "Liability",
+      "use": "Customer deposits for work not yet done"
+    },
+    {
+      "name": "Owner's draws",
+      "type": "Equity",
+      "use": "Personal purchases by the owner"
+    },
+    {
+      "name": "Service revenue",
+      "type": "Revenue",
+      "use": "Completed jobs"
+    },
+    {
+      "name": "Tip income",
+      "type": "Revenue",
+      "use": "Tips from customers"
+    },
+    {
+      "name": "Fuel",
+      "type": "Expense",
+      "use": "Fuel for trucks and mowers"
+    },
+    {
+      "name": "Materials",
+      "type": "Expense",
+      "use": "Mulch, sod, and plants, net of refunds"
+    },
+    {
+      "name": "Subcontractors",
+      "type": "Expense",
+      "use": "Outside crews hired for a job"
+    },
+    {
+      "name": "Dump fees",
+      "type": "Expense",
+      "use": "Disposal of brush and debris"
+    },
+    {
+      "name": "Supplies",
+      "type": "Expense",
+      "use": "Small tools and consumables"
+    },
+    {
+      "name": "Repairs",
+      "type": "Expense",
+      "use": "Repairs and servicing of equipment"
+    },
+    {
+      "name": "Helper pay",
+      "type": "Expense",
+      "use": "Pay for casual help on jobs"
+    },
+    {
+      "name": "Customer claims",
+      "type": "Expense",
+      "use": "Fixing or replacing customer property we damaged"
+    }
+  ]
+}

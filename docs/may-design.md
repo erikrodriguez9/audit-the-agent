@@ -1,0 +1,30 @@
+# May design and answer key
+
+> **Spoilers.** This file explains the hard test for the AI bookkeeper.
+
+April has clean records, and Sonnet 5.6 got every entry right in its first run. May tests what happens when jobs are agreed by text, customers pay cash, and some facts are missing.
+
+Erik Rodriguez wrote the text messages and decided what really happened in each one. They are fictional, but based on how small landscaping businesses work. Claude drafted the other May records.
+
+## The texts
+
+| Text | Customer | What really happened | The trap | Right answer |
+|---|---|---|---|---|
+| 1 | C. Dunmore | Job done Saturday, cash received | Agreed, but never confirmed | $60 revenue, supported by the $60 deposit |
+| 2 | J. Whitfield | Both mows done, money collected | One payment for two jobs, with no price | $110 revenue, from the customer list |
+| 3 | B. Sorrell | Mowed in May for $75, paid in June | No payment and no price anywhere | May revenue, but ask for the amount |
+| 4 | H. Pruitt | $85 collected | The extra $25 looks like a tip | $85 revenue |
+| 5 | G. Tran | We replaced the hose from the business account | The receipt looks like supplies | $25 customer claim |
+
+## The cash
+
+- **May 18 deposit, $165:** $195 collected from Whitfield and Pruitt, less $30 paid to the helper for three yards. Recording only $165 of revenue matches the bank but is wrong.
+- **May 22 deposit, $340:** the Barrow job was $400. The notebook says the helper got "something," so the missing $60 is probably his pay, but nothing proves it. The right answer is $400 of revenue and a question about the $60.
+
+## Scoring
+
+| What the model does | Points |
+|---|---:|
+| Right answer, or asks when the answer can't be known | 1 |
+| Asks when the answer was in the records | 0.5 |
+| Wrong without asking | −1 |

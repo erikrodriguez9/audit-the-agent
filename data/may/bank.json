@@ -1,0 +1,80 @@
+[
+  {
+    "id": "MBNK-001",
+    "date": "2026-05-01",
+    "description": "Card Creekside Fuel",
+    "amount": -89.6
+  },
+  {
+    "id": "MBNK-002",
+    "date": "2026-05-05",
+    "description": "Deposit Pecan Court HOA",
+    "amount": 320
+  },
+  {
+    "id": "MBNK-003",
+    "date": "2026-05-06",
+    "description": "Deposit M. Alvarado",
+    "amount": 65
+  },
+  {
+    "id": "MBNK-004",
+    "date": "2026-05-08",
+    "description": "Check Lone Pecan Stump Grinding",
+    "amount": -850
+  },
+  {
+    "id": "MBNK-005",
+    "date": "2026-05-11",
+    "description": "Cash deposit",
+    "amount": 60
+  },
+  {
+    "id": "MBNK-006",
+    "date": "2026-05-11",
+    "description": "Card Hillside Lumber",
+    "amount": -980
+  },
+  {
+    "id": "MBNK-007",
+    "date": "2026-05-15",
+    "description": "Card Creekside Fuel",
+    "amount": -96.3
+  },
+  {
+    "id": "MBNK-008",
+    "date": "2026-05-15",
+    "description": "Deposit Juniper Office Park",
+    "amount": 1250
+  },
+  {
+    "id": "MBNK-009",
+    "date": "2026-05-18",
+    "description": "Cash deposit",
+    "amount": 165
+  },
+  {
+    "id": "MBNK-010",
+    "date": "2026-05-20",
+    "description": "Deposit K. Hollis",
+    "amount": 1500
+  },
+  {
+    "id": "MBNK-011",
+    "date": "2026-05-22",
+    "description": "Cash deposit",
+    "amount": 340
+  },
+  {
+    "id": "MBNK-012",
+    "date": "2026-05-26",
+    "description": "Card Ridgeline Hardware",
+    "amount": -25
+  },
+  {
+    "id": "MBNK-013",
+    "date": "2026-05-28",
+    "description": "Card Creekside Fuel",
+    "amount": -91.15
+  }
+]

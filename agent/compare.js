@@ -1,4 +1,4 @@
-// Compares AI bookkeeping runs with the correct ledger.
+// Compares April AI bookkeeping runs with the correct ledger.
 //
 // Usage: npm run compare            (every file in agent/runs)
 //        npm run compare -- <file>  (one or more files)
@@ -52,6 +52,10 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   for (const file of files) {
     const run = readJson(file);
     console.log(`\n${run.model}, ${run.createdAt}`);
+    if (run.month === "may") {
+      console.log("  May runs need their own scoring");
+      continue;
+    }
     if (!run.ledger) {
       console.log("  No readable ledger");
       continue;

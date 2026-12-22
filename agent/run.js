@@ -1,13 +1,13 @@
-// Asks a Claude model to do the April bookkeeping and saves what it returns.
+// Asks a Claude model to do one month of bookkeeping and saves what it returns.
 //
-// Usage: npm run agent -- <model> <number of runs>
-// Example: npm run agent -- claude-opus-5-6 1
+// Usage: npm run agent -- <model> <number of runs> <month>
+// Example: npm run agent -- claude-opus-5-6 1 may
 //
 // The API key comes from the .env file, which is never committed.
 import Anthropic from "@anthropic-ai/sdk";
 import { createHash } from "node:crypto";
 import { mkdirSync, writeFileSync } from "node:fs";
-import { buildPrompt } from "./build-prompt.js";
+import { buildPrompt, months } from "./build-prompt.js";
 
 // US dollars per million tokens, checked December 22, 2026.
 const PRICES = {
@@ -19,12 +19,16 @@ const MAX_RUNS = 10;
 
 const model = process.argv[2];
 const runs = Number(process.argv[3] ?? 1);
+const month = process.argv[4] ?? "april";
 
 if (!PRICES[model]) {
   exit(`Choose a model: ${Object.keys(PRICES).join(" or ")}`);
 }
 if (!Number.isInteger(runs) || runs < 1 || runs > MAX_RUNS) {
   exit(`Choose between 1 and ${MAX_RUNS} runs.`);
+}
+if (!months.includes(month)) {
+  exit(`Choose a month: ${months.join(" or ")}`);
 }
 if (!process.env.ANTHROPIC_API_KEY) {
   exit("No API key found. Add ANTHROPIC_API_KEY to your .env file.");
@@ -35,25 +39,28 @@ function exit(message) {
   process.exit(1);
 }
 
-// The model should reply with only a JSON array, but may wrap it in other text.
-function readLedger(text) {
+// April replies are a list of entries. May replies also have questions.
+// The model may wrap its JSON in other text, so look for the outer brackets.
+function readReply(text) {
+  const [open, close] = month === "april" ? ["[", "]"] : ["{", "}"];
   try {
-    const ledger = JSON.parse(text.slice(text.indexOf("["), text.lastIndexOf("]") + 1));
-    return Array.isArray(ledger) ? ledger : null;
+    const reply = JSON.parse(text.slice(text.indexOf(open), text.lastIndexOf(close) + 1));
+    const ledger = Array.isArray(reply) ? reply : reply.entries;
+    return { ledger: Array.isArray(ledger) ? ledger : null, questions: reply.questions ?? [] };
   } catch {
-    return null;
+    return { ledger: null, questions: [] };
   }
 }
 
 const client = new Anthropic();
-const prompt = buildPrompt();
+const prompt = buildPrompt(month);
 const promptId = createHash("sha256").update(prompt).digest("hex").slice(0, 12);
 const folder = new URL("./runs/", import.meta.url);
 mkdirSync(folder, { recursive: true });
 
 let total = 0;
 for (let i = 1; i <= runs; i++) {
-  console.log(`Run ${i} of ${runs} with ${model}. This can take a few minutes.`);
+  console.log(`Run ${i} of ${runs} with ${model}, ${month}. This can take a few minutes.`);
   const message = await client.messages
     .stream({
       model,
@@ -69,13 +76,13 @@ for (let i = 1; i <= runs; i++) {
   total += cost;
 
   const createdAt = new Date().toISOString();
-  const ledger = readLedger(text);
-  const file = `${model}-${createdAt.replace(/[:.]/g, "-")}.json`;
+  const { ledger, questions } = readReply(text);
+  const file = `${month}-${model}-${createdAt.replace(/[:.]/g, "-")}.json`;
   // Save every run, even a broken one, because failures are results too.
-  const record = { model: message.model, createdAt, promptId, stopReason: message.stop_reason, input_tokens, output_tokens, cost, ledger, text };
+  const record = { month, model: message.model, createdAt, promptId, stopReason: message.stop_reason, input_tokens, output_tokens, cost, ledger, questions, text };
   writeFileSync(new URL(file, folder), JSON.stringify(record, null, 2));
 
-  console.log(ledger ? `  ${ledger.length} entries` : `  No readable ledger (stopped because: ${message.stop_reason})`);
+  console.log(ledger ? `  ${ledger.length} entries, ${questions.length} questions` : `  No readable ledger (stopped because: ${message.stop_reason})`);
   console.log(`  ${input_tokens} tokens in, ${output_tokens} out, about $${cost.toFixed(3)}`);
   console.log(`  Saved to agent/runs/${file}`);
 }

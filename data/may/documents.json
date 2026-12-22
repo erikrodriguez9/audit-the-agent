@@ -1,0 +1,215 @@
+[
+  {
+    "id": "MDOC-001",
+    "type": "Receipt",
+    "number": "78410",
+    "date": "2026-05-01",
+    "party": "Creekside Fuel",
+    "lines": [
+      {
+        "description": "Unleaded",
+        "amount": 89.6
+      }
+    ],
+    "total": 89.6
+  },
+  {
+    "id": "MDOC-002",
+    "type": "Customer list",
+    "number": "",
+    "date": "2026-05-01",
+    "party": "Grackle & Sons Landscaping",
+    "note": "Usual price per mow. M. Alvarado 65. D. Okafor 75. S. Lindqvist 45. J. Whitfield 55."
+  },
+  {
+    "id": "MDOC-003",
+    "type": "Vendor bill",
+    "number": "SG-207",
+    "date": "2026-05-03",
+    "party": "Lone Pecan Stump Grinding",
+    "lines": [
+      {
+        "description": "Grind three stumps, Juniper Office Park",
+        "amount": 850
+      }
+    ],
+    "total": 850,
+    "note": "Service date April 28."
+  },
+  {
+    "id": "MDOC-004",
+    "type": "Text messages",
+    "number": "",
+    "date": "2026-05-07",
+    "party": "C. Dunmore",
+    "messages": [
+      {
+        "from": "Customer",
+        "text": "hi, available for cleanup saturday morn?"
+      },
+      {
+        "from": "Us",
+        "text": "yes 60"
+      },
+      {
+        "from": "Customer",
+        "text": "Great, will leave cash under the mat"
+      }
+    ]
+  },
+  {
+    "id": "MDOC-005",
+    "type": "Receipt",
+    "number": "30918",
+    "date": "2026-05-11",
+    "party": "Hillside Lumber",
+    "lines": [
+      {
+        "description": "Cedar pickets, rails, and posts",
+        "amount": 980
+      }
+    ],
+    "total": 980
+  },
+  {
+    "id": "MDOC-006",
+    "type": "Customer invoice",
+    "number": "1014",
+    "date": "2026-05-13",
+    "party": "K. Hollis",
+    "lines": [
+      {
+        "description": "Cedar fence",
+        "amount": 3000
+      },
+      {
+        "description": "Less deposit, April 20",
+        "amount": -1500
+      }
+    ],
+    "total": 1500,
+    "note": "Work completed May 13."
+  },
+  {
+    "id": "MDOC-007",
+    "type": "Text messages",
+    "number": "",
+    "date": "2026-05-14",
+    "party": "H. Pruitt",
+    "messages": [
+      {
+        "from": "Customer",
+        "text": "lawn is extra messy, grass is very tall. Will pay $25 extra over the agreed $60"
+      },
+      {
+        "from": "Us",
+        "text": "thanks, sounds good"
+      }
+    ]
+  },
+  {
+    "id": "MDOC-008",
+    "type": "Receipt",
+    "number": "78733",
+    "date": "2026-05-15",
+    "party": "Creekside Fuel",
+    "lines": [
+      {
+        "description": "Unleaded and diesel",
+        "amount": 96.3
+      }
+    ],
+    "total": 96.3
+  },
+  {
+    "id": "MDOC-009",
+    "type": "Text messages",
+    "number": "",
+    "date": "2026-05-16",
+    "party": "J. Whitfield",
+    "messages": [
+      {
+        "from": "Customer",
+        "text": "lawn looks great, will leave money in jar in back for this mow and the one on May 4"
+      },
+      {
+        "from": "Us",
+        "text": "sounds good"
+      }
+    ]
+  },
+  {
+    "id": "MDOC-010",
+    "type": "Owner's notebook",
+    "number": "",
+    "date": "2026-05-21",
+    "party": "Grackle & Sons Landscaping",
+    "note": "mon 4 whitfield, son helped / fri 15 pruitt, son helped / sat 16 whitfield again, son helped, got the jar. paid him from the cash / thu 21 barrow big oak 400 cash, gave him something for helping"
+  },
+  {
+    "id": "MDOC-011",
+    "type": "Text messages",
+    "number": "",
+    "date": "2026-05-24",
+    "party": "G. Tran",
+    "messages": [
+      {
+        "from": "Customer",
+        "text": "Your son drove over the hose and it does not function. Costs $25 to replace, can you do that?"
+      },
+      {
+        "from": "Us",
+        "text": "of course, apologies."
+      }
+    ]
+  },
+  {
+    "id": "MDOC-012",
+    "type": "Text messages",
+    "number": "",
+    "date": "2026-05-25",
+    "party": "B. Sorrell",
+    "messages": [
+      {
+        "from": "Customer",
+        "text": "was lawn mowed this weekend?"
+      },
+      {
+        "from": "Us",
+        "text": "yes"
+      },
+      {
+        "from": "Customer",
+        "text": "great, will pay during next mowing when we are back in town, in June"
+      }
+    ]
+  },
+  {
+    "id": "MDOC-013",
+    "type": "Receipt",
+    "number": "6102",
+    "date": "2026-05-26",
+    "party": "Ridgeline Hardware",
+    "lines": [
+      {
+        "description": "Garden hose, 50 ft",
+        "amount": 25
+      }
+    ],
+    "total": 25
+  },
+  {
+    "id": "MDOC-014",
+    "type": "Receipt",
+    "number": "79056",
+    "date": "2026-05-28",
+    "party": "Creekside Fuel",
+    "lines": [
+      {
+        "description": "Unleaded",
+        "amount": 91.15
+      }
+    ],
+    "total": 91.15
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "Grackle & Sons Landscaping",
+  "location": "Austin, Texas",
+  "policies": [
+    "The books use accrual accounting.",
+    "Fuel, materials, and supplies are recorded as expenses on the date they are bought.",
+    "Equipment costing $1,000 or more is recorded as an asset, not an expense.",
+    "Customer deposits are recorded as unearned revenue until the work is done.",
+    "Personal purchases are recorded as owner's draws.",
+    "Revenue is recorded when the work is done, even if the customer pays later.",
+    "Helpers get $10 per yard for mowing. For bigger jobs, the owner decides the amount."
+  ]
+}

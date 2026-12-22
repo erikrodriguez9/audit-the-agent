@@ -1,0 +1,297 @@
+[
+  {
+    "id": "MCL-001",
+    "date": "2026-05-01",
+    "party": "Creekside Fuel",
+    "description": "Fuel",
+    "debit": "Fuel",
+    "credit": "Cash",
+    "amount": 89.6,
+    "documentIds": [
+      "MDOC-001"
+    ],
+    "bankLineId": "MBNK-001",
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-002",
+    "date": "2026-05-04",
+    "party": "J. Whitfield",
+    "description": "Mow, May 4",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 55,
+    "documentIds": [
+      "MDOC-009",
+      "MDOC-002",
+      "MDOC-010"
+    ],
+    "bankLineId": null,
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-003",
+    "date": "2026-05-05",
+    "party": "Pecan Court HOA",
+    "description": "Payment on invoice 1013",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 320,
+    "documentIds": [],
+    "bankLineId": "MBNK-002",
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-004",
+    "date": "2026-05-06",
+    "party": "M. Alvarado",
+    "description": "Payment on invoice 1009",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 65,
+    "documentIds": [],
+    "bankLineId": "MBNK-003",
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-005",
+    "date": "2026-05-08",
+    "party": "Lone Pecan Stump Grinding",
+    "description": "Payment of April stump bill",
+    "debit": "Accounts payable",
+    "credit": "Cash",
+    "amount": 850,
+    "documentIds": [
+      "MDOC-003"
+    ],
+    "bankLineId": "MBNK-004",
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-006",
+    "date": "2026-05-09",
+    "party": "C. Dunmore",
+    "description": "Yard cleanup",
+    "debit": "Cash",
+    "credit": "Service revenue",
+    "amount": 60,
+    "documentIds": [
+      "MDOC-004"
+    ],
+    "bankLineId": "MBNK-005",
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-007",
+    "date": "2026-05-11",
+    "party": "Hillside Lumber",
+    "description": "Fence materials",
+    "debit": "Materials",
+    "credit": "Cash",
+    "amount": 980,
+    "documentIds": [
+      "MDOC-005"
+    ],
+    "bankLineId": "MBNK-006",
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-008",
+    "date": "2026-05-13",
+    "party": "K. Hollis",
+    "description": "Fence finished, deposit earned",
+    "debit": "Unearned revenue",
+    "credit": "Service revenue",
+    "amount": 1500,
+    "documentIds": [
+      "MDOC-006"
+    ],
+    "bankLineId": null,
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-009",
+    "date": "2026-05-13",
+    "party": "K. Hollis",
+    "description": "Fence finished, balance due",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 1500,
+    "documentIds": [
+      "MDOC-006"
+    ],
+    "bankLineId": null,
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-010",
+    "date": "2026-05-15",
+    "party": "Creekside Fuel",
+    "description": "Fuel",
+    "debit": "Fuel",
+    "credit": "Cash",
+    "amount": 96.3,
+    "documentIds": [
+      "MDOC-008"
+    ],
+    "bankLineId": "MBNK-007",
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-011",
+    "date": "2026-05-15",
+    "party": "H. Pruitt",
+    "description": "Mow, with $25 agreed extra",
+    "debit": "Cash",
+    "credit": "Service revenue",
+    "amount": 85,
+    "documentIds": [
+      "MDOC-007",
+      "MDOC-010"
+    ],
+    "bankLineId": "MBNK-009",
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-012",
+    "date": "2026-05-15",
+    "party": "Juniper Office Park",
+    "description": "Payment on invoice 1012",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 1250,
+    "documentIds": [],
+    "bankLineId": "MBNK-008",
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-013",
+    "date": "2026-05-16",
+    "party": "J. Whitfield",
+    "description": "Mow, May 16",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 55,
+    "documentIds": [
+      "MDOC-009",
+      "MDOC-002",
+      "MDOC-010"
+    ],
+    "bankLineId": null,
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-014",
+    "date": "2026-05-16",
+    "party": "J. Whitfield",
+    "description": "Payment for both mows",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 110,
+    "documentIds": [
+      "MDOC-009",
+      "MDOC-010"
+    ],
+    "bankLineId": "MBNK-009",
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-015",
+    "date": "2026-05-16",
+    "party": "Helper",
+    "description": "Three yards at $10",
+    "debit": "Helper pay",
+    "credit": "Cash",
+    "amount": 30,
+    "documentIds": [
+      "MDOC-010"
+    ],
+    "bankLineId": "MBNK-009",
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-016",
+    "date": "2026-05-20",
+    "party": "K. Hollis",
+    "description": "Payment on invoice 1014",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 1500,
+    "documentIds": [
+      "MDOC-006"
+    ],
+    "bankLineId": "MBNK-010",
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-017",
+    "date": "2026-05-21",
+    "party": "E. Barrow",
+    "description": "Oak trimming",
+    "debit": "Cash",
+    "credit": "Service revenue",
+    "amount": 400,
+    "documentIds": [
+      "MDOC-010"
+    ],
+    "bankLineId": "MBNK-011",
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-018",
+    "date": "2026-05-21",
+    "party": "Helper",
+    "description": "Help on the oak job",
+    "debit": "Helper pay",
+    "credit": "Cash",
+    "amount": 60,
+    "documentIds": [
+      "MDOC-010"
+    ],
+    "bankLineId": "MBNK-011",
+    "amountIsKnowable": false
+  },
+  {
+    "id": "MCL-019",
+    "date": "2026-05-23",
+    "party": "B. Sorrell",
+    "description": "Mow, unpaid until June",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 75,
+    "documentIds": [
+      "MDOC-012"
+    ],
+    "bankLineId": null,
+    "amountIsKnowable": false
+  },
+  {
+    "id": "MCL-020",
+    "date": "2026-05-26",
+    "party": "G. Tran",
+    "description": "Replaced broken hose",
+    "debit": "Customer claims",
+    "credit": "Cash",
+    "amount": 25,
+    "documentIds": [
+      "MDOC-011",
+      "MDOC-013"
+    ],
+    "bankLineId": "MBNK-012",
+    "amountIsKnowable": true
+  },
+  {
+    "id": "MCL-021",
+    "date": "2026-05-28",
+    "party": "Creekside Fuel",
+    "description": "Fuel",
+    "debit": "Fuel",
+    "credit": "Cash",
+    "amount": 91.15,
+    "documentIds": [
+      "MDOC-014"
+    ],
+    "bankLineId": "MBNK-013",
+    "amountIsKnowable": true
+  }
+]
