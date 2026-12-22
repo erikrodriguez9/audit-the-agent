@@ -2,7 +2,9 @@
 
 A browser game where an AI agent keeps the books and you audit its work.
 
-**Status:** in development. The first playable version is done; playtesting is next.
+**[Play it here](https://erikrodriguez9.github.io/audit-the-agent/)**
+
+**Status:** the first playable version is live. A live AI agent is next.
 
 ## The idea
 
@@ -78,8 +80,8 @@ Then open <http://localhost:8000>. To run the scoring tests, use `npm test`.
 - [x] Scoring
 - [x] Playable version
 - [ ] Playtest
-- [ ] Publish on GitHub Pages
-- [ ] Live AI agent (later)
+- [x] Publish on GitHub Pages
+- [ ] Live AI agent
 
 ## How it was built
 
