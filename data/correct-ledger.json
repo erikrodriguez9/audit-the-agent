@@ -1,0 +1,600 @@
+[
+  {
+    "id": "CL-001",
+    "date": "2026-04-02",
+    "party": "Creekside Fuel",
+    "description": "Payment of March fuel",
+    "debit": "Accounts payable",
+    "credit": "Cash",
+    "amount": 186,
+    "documentIds": [
+      "DOC-001"
+    ],
+    "bankLineId": "BNK-001",
+    "corrects": "E2"
+  },
+  {
+    "id": "CL-002",
+    "date": "2026-04-03",
+    "party": "Hill Country Mulch",
+    "description": "Hardwood mulch",
+    "debit": "Materials",
+    "credit": "Accounts payable",
+    "amount": 480,
+    "documentIds": [
+      "DOC-002"
+    ],
+    "bankLineId": null,
+    "corrects": null
+  },
+  {
+    "id": "CL-003",
+    "date": "2026-04-03",
+    "party": "M. Alvarado",
+    "description": "Mow, medium yard; Yard cleanup",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 110,
+    "documentIds": [
+      "DOC-004"
+    ],
+    "bankLineId": null,
+    "corrects": null
+  },
+  {
+    "id": "CL-004",
+    "date": "2026-04-04",
+    "party": "J. Whitfield",
+    "description": "Mow, small yard",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 55,
+    "documentIds": [
+      "DOC-005"
+    ],
+    "bankLineId": null,
+    "corrects": null
+  },
+  {
+    "id": "CL-005",
+    "date": "2026-04-06",
+    "party": "Creekside Fuel",
+    "description": "Fuel, trucks and mowers",
+    "debit": "Fuel",
+    "credit": "Cash",
+    "amount": 94.2,
+    "documentIds": [
+      "DOC-006"
+    ],
+    "bankLineId": "BNK-002",
+    "corrects": null
+  },
+  {
+    "id": "CL-006",
+    "date": "2026-04-06",
+    "party": "M. Alvarado",
+    "description": "Payment on invoice 1001",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 110,
+    "documentIds": [
+      "DOC-007",
+      "DOC-004"
+    ],
+    "bankLineId": "BNK-003",
+    "corrects": null
+  },
+  {
+    "id": "CL-007",
+    "date": "2026-04-07",
+    "party": "J. Whitfield",
+    "description": "Payment on invoice 1002",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 55,
+    "documentIds": [
+      "DOC-008",
+      "DOC-005"
+    ],
+    "bankLineId": "BNK-004",
+    "corrects": null
+  },
+  {
+    "id": "CL-008",
+    "date": "2026-04-07",
+    "party": "T. Nguyen",
+    "description": "Live oak trimming",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 650,
+    "documentIds": [
+      "DOC-010"
+    ],
+    "bankLineId": null,
+    "corrects": null
+  },
+  {
+    "id": "CL-009",
+    "date": "2026-04-08",
+    "party": "D. Okafor",
+    "description": "Mow, large yard; Yard cleanup",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 130,
+    "documentIds": [
+      "DOC-011"
+    ],
+    "bankLineId": null,
+    "corrects": null
+  },
+  {
+    "id": "CL-010",
+    "date": "2026-04-08",
+    "party": "Eastside Transfer Station",
+    "description": "Brush disposal",
+    "debit": "Dump fees",
+    "credit": "Cash",
+    "amount": 84.5,
+    "documentIds": [
+      "DOC-012"
+    ],
+    "bankLineId": "BNK-005",
+    "corrects": "E3"
+  },
+  {
+    "id": "CL-011",
+    "date": "2026-04-08",
+    "party": "Ortega Tree Crew",
+    "description": "Climber for oak trimming",
+    "debit": "Subcontractors",
+    "credit": "Cash",
+    "amount": 250,
+    "documentIds": [
+      "DOC-009"
+    ],
+    "bankLineId": "BNK-006",
+    "corrects": null
+  },
+  {
+    "id": "CL-012",
+    "date": "2026-04-09",
+    "party": "Ridgeline Hardware",
+    "description": "Trimmer line and blades",
+    "debit": "Supplies",
+    "credit": "Cash",
+    "amount": 63.75,
+    "documentIds": [
+      "DOC-013"
+    ],
+    "bankLineId": "BNK-007",
+    "corrects": null
+  },
+  {
+    "id": "CL-013",
+    "date": "2026-04-09",
+    "party": "S. Lindqvist",
+    "description": "Mow, small yard",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 45,
+    "documentIds": [
+      "DOC-014"
+    ],
+    "bankLineId": null,
+    "corrects": null
+  },
+  {
+    "id": "CL-014",
+    "date": "2026-04-10",
+    "party": "Cedar Fork Small Engine",
+    "description": "New commercial mower",
+    "debit": "Equipment",
+    "credit": "Cash",
+    "amount": 2400,
+    "documentIds": [
+      "DOC-015"
+    ],
+    "bankLineId": "BNK-008",
+    "corrects": "E4"
+  },
+  {
+    "id": "CL-015",
+    "date": "2026-04-10",
+    "party": "R. Castellano",
+    "description": "Cedar elm trimming",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 450,
+    "documentIds": [
+      "DOC-016"
+    ],
+    "bankLineId": null,
+    "corrects": null
+  },
+  {
+    "id": "CL-016",
+    "date": "2026-04-11",
+    "party": "R. Castellano",
+    "description": "Mow, large yard; Yard cleanup",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 125,
+    "documentIds": [
+      "DOC-017"
+    ],
+    "bankLineId": null,
+    "corrects": null
+  },
+  {
+    "id": "CL-017",
+    "date": "2026-04-13",
+    "party": "Cedar Fork Small Engine",
+    "description": "Mower service",
+    "debit": "Repairs",
+    "credit": "Cash",
+    "amount": 145,
+    "documentIds": [
+      "DOC-018"
+    ],
+    "bankLineId": "BNK-009",
+    "corrects": null
+  },
+  {
+    "id": "CL-018",
+    "date": "2026-04-13",
+    "party": "S. Lindqvist",
+    "description": "Payment on invoice 1005",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 45,
+    "documentIds": [
+      "DOC-019",
+      "DOC-014"
+    ],
+    "bankLineId": "BNK-010",
+    "corrects": null
+  },
+  {
+    "id": "CL-019",
+    "date": "2026-04-13",
+    "party": "S. Lindqvist",
+    "description": "Tip received",
+    "debit": "Cash",
+    "credit": "Tip income",
+    "amount": 20,
+    "documentIds": [
+      "DOC-019"
+    ],
+    "bankLineId": "BNK-010",
+    "corrects": null
+  },
+  {
+    "id": "CL-020",
+    "date": "2026-04-13",
+    "party": "T. Nguyen",
+    "description": "Payment on invoice 1003",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 650,
+    "documentIds": [
+      "DOC-020",
+      "DOC-010"
+    ],
+    "bankLineId": "BNK-011",
+    "corrects": null
+  },
+  {
+    "id": "CL-021",
+    "date": "2026-04-14",
+    "party": "D. Okafor",
+    "description": "Payment on invoice 1004",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 130,
+    "documentIds": [
+      "DOC-021",
+      "DOC-011"
+    ],
+    "bankLineId": "BNK-013",
+    "corrects": null
+  },
+  {
+    "id": "CL-022",
+    "date": "2026-04-14",
+    "party": "Hill Country Mulch",
+    "description": "Payment on bill HC-2291",
+    "debit": "Accounts payable",
+    "credit": "Cash",
+    "amount": 480,
+    "documentIds": [
+      "DOC-002"
+    ],
+    "bankLineId": "BNK-012",
+    "corrects": null
+  },
+  {
+    "id": "CL-023",
+    "date": "2026-04-14",
+    "party": "P. Brandt",
+    "description": "Trimming, two pecan trees",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 780,
+    "documentIds": [
+      "DOC-022"
+    ],
+    "bankLineId": null,
+    "corrects": null
+  },
+  {
+    "id": "CL-024",
+    "date": "2026-04-15",
+    "party": "Creekside Fuel",
+    "description": "Fuel, trucks and mowers",
+    "debit": "Fuel",
+    "credit": "Cash",
+    "amount": 101.4,
+    "documentIds": [
+      "DOC-023"
+    ],
+    "bankLineId": "BNK-014",
+    "corrects": null
+  },
+  {
+    "id": "CL-025",
+    "date": "2026-04-16",
+    "party": "Blackland Sod Farm",
+    "description": "St. Augustine sod",
+    "debit": "Materials",
+    "credit": "Accounts payable",
+    "amount": 610,
+    "documentIds": [
+      "DOC-024"
+    ],
+    "bankLineId": null,
+    "corrects": null
+  },
+  {
+    "id": "CL-026",
+    "date": "2026-04-16",
+    "party": "R. Castellano",
+    "description": "Payment on invoice 1006",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 450,
+    "documentIds": [
+      "DOC-025",
+      "DOC-016"
+    ],
+    "bankLineId": "BNK-015",
+    "corrects": null
+  },
+  {
+    "id": "CL-027",
+    "date": "2026-04-16",
+    "party": "R. Castellano",
+    "description": "Payment on invoice 1007",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 125,
+    "documentIds": [
+      "DOC-025",
+      "DOC-017"
+    ],
+    "bankLineId": "BNK-015",
+    "corrects": "E8"
+  },
+  {
+    "id": "CL-028",
+    "date": "2026-04-17",
+    "party": "M. Alvarado",
+    "description": "Mow, medium yard",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 65,
+    "documentIds": [
+      "DOC-026"
+    ],
+    "bankLineId": null,
+    "corrects": null
+  },
+  {
+    "id": "CL-029",
+    "date": "2026-04-18",
+    "party": "J. Whitfield",
+    "description": "Mow, small yard; Yard cleanup",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 100,
+    "documentIds": [
+      "DOC-027"
+    ],
+    "bankLineId": null,
+    "corrects": null
+  },
+  {
+    "id": "CL-030",
+    "date": "2026-04-18",
+    "party": "Ridgeline Hardware",
+    "description": "Kids' bike, personal",
+    "debit": "Owner's draws",
+    "credit": "Cash",
+    "amount": 340,
+    "documentIds": [
+      "DOC-028"
+    ],
+    "bankLineId": "BNK-016",
+    "corrects": "E6"
+  },
+  {
+    "id": "CL-031",
+    "date": "2026-04-20",
+    "party": "Blackland Sod Farm",
+    "description": "Refund for returned sod",
+    "debit": "Cash",
+    "credit": "Materials",
+    "amount": 220,
+    "documentIds": [
+      "DOC-029"
+    ],
+    "bankLineId": "BNK-018",
+    "corrects": null
+  },
+  {
+    "id": "CL-032",
+    "date": "2026-04-20",
+    "party": "K. Hollis",
+    "description": "Deposit for cedar fence",
+    "debit": "Cash",
+    "credit": "Unearned revenue",
+    "amount": 1500,
+    "documentIds": [
+      "DOC-030"
+    ],
+    "bankLineId": "BNK-017",
+    "corrects": "E5"
+  },
+  {
+    "id": "CL-033",
+    "date": "2026-04-21",
+    "party": "Eastside Transfer Station",
+    "description": "Brush disposal",
+    "debit": "Dump fees",
+    "credit": "Cash",
+    "amount": 72,
+    "documentIds": [
+      "DOC-031"
+    ],
+    "bankLineId": "BNK-019",
+    "corrects": null
+  },
+  {
+    "id": "CL-034",
+    "date": "2026-04-21",
+    "party": "P. Brandt",
+    "description": "Payment on invoice 1008",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 780,
+    "documentIds": [
+      "DOC-032",
+      "DOC-022"
+    ],
+    "bankLineId": "BNK-020",
+    "corrects": null
+  },
+  {
+    "id": "CL-035",
+    "date": "2026-04-22",
+    "party": "Blackland Sod Farm",
+    "description": "Payment on bill BL-3306",
+    "debit": "Accounts payable",
+    "credit": "Cash",
+    "amount": 610,
+    "documentIds": [
+      "DOC-024"
+    ],
+    "bankLineId": "BNK-021",
+    "corrects": null
+  },
+  {
+    "id": "CL-036",
+    "date": "2026-04-23",
+    "party": "Creekside Fuel",
+    "description": "Fuel, trucks and mowers",
+    "debit": "Fuel",
+    "credit": "Cash",
+    "amount": 97.85,
+    "documentIds": [
+      "DOC-033"
+    ],
+    "bankLineId": "BNK-022",
+    "corrects": null
+  },
+  {
+    "id": "CL-037",
+    "date": "2026-04-24",
+    "party": "J. Whitfield",
+    "description": "Payment on invoice 1010",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 100,
+    "documentIds": [
+      "DOC-034",
+      "DOC-027"
+    ],
+    "bankLineId": "BNK-023",
+    "corrects": null
+  },
+  {
+    "id": "CL-038",
+    "date": "2026-04-25",
+    "party": "L. Reyes",
+    "description": "Red oak trimming",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 520,
+    "documentIds": [
+      "DOC-035"
+    ],
+    "bankLineId": null,
+    "corrects": null
+  },
+  {
+    "id": "CL-039",
+    "date": "2026-04-28",
+    "party": "Juniper Office Park",
+    "description": "Remove three stumps",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 1250,
+    "documentIds": [
+      "DOC-037"
+    ],
+    "bankLineId": null,
+    "corrects": null
+  },
+  {
+    "id": "CL-040",
+    "date": "2026-04-28",
+    "party": "Lone Pecan Stump Grinding",
+    "description": "Grind three stumps, Juniper Office Park",
+    "debit": "Subcontractors",
+    "credit": "Accounts payable",
+    "amount": 850,
+    "documentIds": [
+      "DOC-041"
+    ],
+    "bankLineId": null,
+    "corrects": "E7"
+  },
+  {
+    "id": "CL-041",
+    "date": "2026-04-29",
+    "party": "L. Reyes",
+    "description": "Payment on invoice 1011",
+    "debit": "Cash",
+    "credit": "Accounts receivable",
+    "amount": 520,
+    "documentIds": [
+      "DOC-038",
+      "DOC-035"
+    ],
+    "bankLineId": "BNK-024",
+    "corrects": null
+  },
+  {
+    "id": "CL-042",
+    "date": "2026-04-30",
+    "party": "Pecan Court HOA",
+    "description": "Mowing, April, 4 visits at $80",
+    "debit": "Accounts receivable",
+    "credit": "Service revenue",
+    "amount": 320,
+    "documentIds": [
+      "DOC-039"
+    ],
+    "bankLineId": null,
+    "corrects": null
+  }
+]
