@@ -4,7 +4,7 @@ A browser game where an AI agent keeps the books and you audit its work.
 
 **[Play it here](https://erikrodriguez9.github.io/audit-the-agent/)**
 
-**Status:** the first playable version is live. A live AI agent is next.
+**Status:** version 1 is complete.
 
 ## The idea
 
@@ -46,6 +46,35 @@ You can only flag an item after opening its evidence. Errors are worth 1, 2, or 
 
 Switch between **software view** and **desk view** at any time. It's the same audit either way.
 
+## Can a real AI do the books?
+
+The mistakes in the game are scripted. To see what a real model gets wrong, Claude Sonnet 5.6 and Claude Opus 5.6 did the same company's bookkeeping, 18 runs in total, for about $1.80.
+
+- **April** has clean records: invoices, receipts, and bank lines.
+- **May** has messy ones: jobs agreed by text, cash payments, helper pay taken from the cash, and two facts that are missing. The best score is 8.
+
+| Test | Sonnet 5.6 | Opus 5.6 |
+|---|---|---|
+| April | 3 of 3 perfect | 3 of 3 perfect |
+| May, asked to list questions | 8, 8, 8 | 8, 8, 8 |
+| May, never told it could ask | 6, 6, 6 | 8, 8, 8 |
+
+**What we found**
+
+1. **Neither model repeated any of the game's 8 mistakes.**
+2. **Sonnet got one thing wrong, three times.** In the last test, it recorded an agreed $25 price increase as a tip.
+3. **Both models always said when a fact was missing, but not always where you would look.** With no place to ask, five of the six runs put the warning about unrecorded revenue in the note on an unrelated fuel receipt. The sixth added its own field, which our program ignored.
+
+The third finding matters most to an auditor. The AI was honest about what it didn't know, but a reviewer who read only the totals, or software that kept only the ledger, would never see it.
+
+**Limits**
+
+- Three runs per test is a small sample.
+- Claude helped write the records and the scoring, and Claude models were tested on them.
+- The scores above were checked by hand. The first version of the scoring code gave Sonnet 6, 8, 8 and then 2, 6, 4, and gave Opus 8, 8, 8 and then 8, 8, 6. It broke its own written rules in two ways, [explained here](docs/may-design.md) (spoilers).
+
+Every run is saved in `agent/runs`.
+
 ## Run it on your computer
 
 The game loads its data files, so it needs a local web server:
@@ -81,11 +110,11 @@ Then open <http://localhost:8000>. To run the scoring tests, use `npm test`.
 - [x] Playable version
 - [ ] Playtest
 - [x] Publish on GitHub Pages
-- [ ] Live AI agent
+- [x] Live AI agent
 
 ## How it was built
 
-Erik Rodriguez came up with several of the planted errors, set the job pricing, wrote the scoring function with coaching from Claude, and made the final design decisions. Claude, an AI model by Anthropic, suggested the concept and drafted the documentation, data, tests, and game interface under his direction.
+Erik Rodriguez came up with several of the planted errors, set the job pricing, wrote the game's scoring function with coaching from Claude, wrote the text messages for the May test, ran the experiments, and made the final design decisions. Claude, an AI model by Anthropic, suggested the concept and drafted the documentation, data, tests, and game interface under his direction.
 
 ---
 

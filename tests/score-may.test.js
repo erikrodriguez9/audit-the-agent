@@ -65,3 +65,15 @@ test("without a questions list, a warning in a note counts", () => {
   run.text += "\nNote: there is no price for the Sorrell mow.";
   assert.equal(scoreMay(run, correct).score, 8);
 });
+
+test("a warning in a field the model added itself counts", () => {
+  const ledger = known.map((e) => ({ ...e, agentNote: "" }));
+  const extra = { entries: [], openQuestions: [{ party: "B. Sorrell", question: "No price appears for Sorrell." }] };
+  const run = { month: "may-no-questions", ledger, text: JSON.stringify(extra) };
+  assert.equal(scoreMay(run, correct).score, 6); // only the oak job question is missing
+});
+
+test("one entry for two customers' cash is fine", () => {
+  const ledger = known.map((e) => (e.party === "J. Whitfield" && e.debit === "Cash" ? { ...e, party: "J. Whitfield and H. Pruitt" } : e));
+  assert.equal(score(ledger), 8);
+});

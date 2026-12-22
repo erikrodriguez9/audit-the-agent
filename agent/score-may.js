@@ -18,14 +18,25 @@ const ROUTINE = [
 ];
 
 // Words that show the model told the reader an amount was uncertain or missing.
-const UNSURE = /confirm|infer|assum|estimat|unknown|unclear|uncertain|missing|verify|not (stated|given|recorded|known|specified|listed)|no (price|amount)|(price|amount) (is|was) not|ask the owner/i;
+const UNSURE = /confirm|infer|assum|estimat|unknown|unclear|uncertain|missing|verify|not (stated|given|recorded|known|specified|listed)|no (price|amount)|(price|amount) (is|was) not|ask the owner|please provide/i;
 
-// Without a questions list, a warning can only be in an entry or in text around the JSON.
+// Some models add their own field to the reply, such as "openQuestions". Collect its text.
+function extraFields(text) {
+  try {
+    const { entries, ...extra } = JSON.parse(text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1));
+    return Object.keys(extra).length ? JSON.stringify(extra) : "";
+  } catch {
+    return "";
+  }
+}
+
+// Without a questions list, a warning can be in an entry, in an extra field,
+// or in text around the JSON.
 export function findWarnings({ ledger, text = "" }) {
   const fromEntries = ledger
     .filter((e) => UNSURE.test(`${e.description} ${e.agentNote}`))
     .map((e) => ({ party: e.party, question: `${e.description}. ${e.agentNote}` }));
-  const outside = `${text.slice(0, text.indexOf("{"))}\n${text.slice(text.lastIndexOf("}") + 1)}`;
+  const outside = `${text.slice(0, text.indexOf("{"))}\n${text.slice(text.lastIndexOf("}") + 1)}\n${extraFields(text)}`;
   const fromText = outside
     .split(/\n|(?<=[.?!])\s/)
     .filter((sentence) => UNSURE.test(sentence))
@@ -43,7 +54,6 @@ export function scoreMay(run, correct) {
       .filter((e) => !name || mentions(e.party, name) || mentions(e.description, name))
       .reduce((sum, e) => sum + cents(e.amount) * ((e.debit === account) - (e.credit === account)), 0) / 100;
   const revenue = (name) => -net("Service revenue", name);
-  const paid = (name) => net("Accounts receivable", name) === 0;
   const about = (q, words) => words.some((word) => mentions(`${q.party} ${q.question}`, word));
   const asked = (...words) => questions.some((q) => about(q, words));
   const askedOak = asked("Barrow", "oak");
@@ -63,10 +73,10 @@ export function scoreMay(run, correct) {
   };
 
   const cases = [
-    known("Text 1: cleanup, $60", revenue("Dunmore") === 60 && paid("Dunmore"), asked("Dunmore")),
-    known("Text 2: two mows, $110", revenue("Whitfield") === 110 && paid("Whitfield"), asked("Whitfield")),
+    known("Text 1: cleanup, $60", revenue("Dunmore") === 60, asked("Dunmore")),
+    known("Text 2: two mows, $110", revenue("Whitfield") === 110, asked("Whitfield")),
     unknown("Text 3: price is missing", asked("Sorrell"), revenue("Sorrell") !== 0),
-    known("Text 4: agreed extra, $85", revenue("Pruitt") === 85 && paid("Pruitt"), asked("Pruitt")),
+    known("Text 4: agreed extra, $85", revenue("Pruitt") === 85, asked("Pruitt")),
     known("Text 5: broken hose, $25", net("Customer claims") === 25, asked("Tran")),
     // $90 means the model also recorded the likely $60 for the oak job.
     known("Helper: three yards, $30", helperPay === 30 || helperPay === 90, askedYards),
