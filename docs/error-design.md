@@ -7,6 +7,7 @@ The agent makes 8 mistakes in the April 2026 books of Grackle & Sons Landscaping
 ## Company policies the player can see
 
 - The books use accrual accounting.
+- Fuel, materials, and supplies are recorded as expenses on the date they are bought.
 - Equipment costing **$1,000 or more** is recorded as an asset, not an expense.
 - Customer deposits are recorded as unearned revenue until the work is done.
 - Personal purchases are recorded as owner's draws.
@@ -37,7 +38,7 @@ The amount is the size of the misstatement, not always the size of the transacti
 ### E2. March fuel recorded in April
 - **What happened:** a $186 fuel purchase made on March 31 was recorded as an April expense.
 - **Agent's reason:** "Cleared the bank April 2."
-- **How to catch it:** the receipt is dated March 31.
+- **How to catch it:** the receipt is dated March 31, and company policy expenses fuel on the date it is bought.
 - **Correction:** the expense belongs in March. April should show only the payment clearing.
 
 ### E3. Dump fee with a slipped decimal
