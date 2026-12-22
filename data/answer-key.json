@@ -3,6 +3,7 @@
     {
       "id": "E1",
       "targetId": "JE-012",
+      "alsoTargets": ["JE-002"],
       "assertion": "Occurrence",
       "alsoAccepted": [],
       "level": "easy",
